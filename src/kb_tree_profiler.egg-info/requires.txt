@@ -1,0 +1,11 @@
+pyyaml>=6.0
+numpy>=1.26
+scikit-learn>=1.4
+tiktoken>=0.7
+sentence-transformers>=3.0
+bertopic>=0.16
+docling>=2.0
+openai>=1.40
+
+[dev]
+pytest>=8.0

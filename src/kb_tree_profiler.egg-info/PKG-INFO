@@ -1,0 +1,42 @@
+Metadata-Version: 2.4
+Name: kb-tree-profiler
+Version: 0.1.0
+Summary: Knowledge base tree profiler using Docling and BERTopic
+Author: Codex
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: pyyaml>=6.0
+Requires-Dist: numpy>=1.26
+Requires-Dist: scikit-learn>=1.4
+Requires-Dist: tiktoken>=0.7
+Requires-Dist: sentence-transformers>=3.0
+Requires-Dist: bertopic>=0.16
+Requires-Dist: docling>=2.0
+Requires-Dist: openai>=1.40
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+
+# KB Tree Profiler
+
+Build a tree-structured knowledge profile from Markdown/TXT/PDF docs using Docling + BERTopic.
+
+## Quickstart
+
+```bash
+python3 -m venv .venv
+. .venv/bin/activate
+pip install -e .[dev]
+kb-profile build --config configs/default.yaml
+pytest
+```
+
+## Outputs
+
+- `chunks.jsonl`
+- `leaf_nodes.json`
+- `tree_profile.json`
+- `build_report.json`
+
+## Notes
+
+- PDF parsing is handled via `docling`. Ensure it is installed and importable in your environment.

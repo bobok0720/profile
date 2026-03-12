@@ -1,0 +1,2 @@
+[console_scripts]
+kb-profile = kb_tree_profiler.cli:main

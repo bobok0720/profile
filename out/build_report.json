@@ -1,0 +1,51 @@
+{
+  "document_count": 3,
+  "chunk_count": 203,
+  "leaf_count": 7,
+  "node_count": 10,
+  "tree_levels": 3,
+  "leaf_size_distribution": {
+    "12": 6,
+    "10": 1
+  },
+  "embedding_cache_hits": 82,
+  "embedding_cache_misses": 0,
+  "bertopic_stats": {
+    "topics": 4,
+    "outliers": 4,
+    "split_ops": 4,
+    "merge_ops": 4,
+    "recursive_levels": 2,
+    "parent_topic_runs": 2,
+    "chunk_type_distribution": {
+      "heading": 35,
+      "body_paragraph": 73,
+      "figures_captions": 7,
+      "tables": 27,
+      "references": 59,
+      "code_pseudocode": 2
+    },
+    "profile_chunk_type_distribution": {
+      "heading": 34,
+      "body_paragraph": 37,
+      "figures_captions": 4,
+      "tables": 6,
+      "code_pseudocode": 1
+    },
+    "profile_chunk_count": 82,
+    "profile_fallback_used": false
+  },
+  "timings": {
+    "ingest": 0.0013787909410893917,
+    "parse": 28.916787666734308,
+    "chunk": 0.23679462494328618,
+    "embed": 0.03422991605475545,
+    "leaf_build": 11.425893334206194,
+    "tree_build": 0.00952879199758172
+  },
+  "integrity_checks": {
+    "chunk_integrity": true,
+    "tree_integrity": true
+  },
+  "warnings": []
+}

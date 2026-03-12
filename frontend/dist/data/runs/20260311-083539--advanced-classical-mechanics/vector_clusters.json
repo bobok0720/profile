@@ -1,0 +1,3794 @@
+[
+  {
+    "vector_id": "vec_000000",
+    "topic_id": 0,
+    "x": 11.22597885131836,
+    "y": 3.0753414630889893,
+    "embedding_index": 0,
+    "source_chunk_id": "chk_aab5075679fb68"
+  },
+  {
+    "vector_id": "vec_000001",
+    "topic_id": 0,
+    "x": 11.248188972473145,
+    "y": 3.218952178955078,
+    "embedding_index": 1,
+    "source_chunk_id": "chk_80e79141522813"
+  },
+  {
+    "vector_id": "vec_000002",
+    "topic_id": 0,
+    "x": 11.117606163024902,
+    "y": 3.130155086517334,
+    "embedding_index": 2,
+    "source_chunk_id": "chk_9049d54decd95e"
+  },
+  {
+    "vector_id": "vec_000003",
+    "topic_id": 0,
+    "x": 11.289558410644531,
+    "y": 3.2578279972076416,
+    "embedding_index": 3,
+    "source_chunk_id": "chk_6d10c054bd8032"
+  },
+  {
+    "vector_id": "vec_000004",
+    "topic_id": 1,
+    "x": 7.154528617858887,
+    "y": 7.439417839050293,
+    "embedding_index": 4,
+    "source_chunk_id": "chk_192d465c158f1a"
+  },
+  {
+    "vector_id": "vec_000005",
+    "topic_id": 1,
+    "x": 7.230462074279785,
+    "y": 7.546288967132568,
+    "embedding_index": 5,
+    "source_chunk_id": "chk_bdd51ea9fd27e3"
+  },
+  {
+    "vector_id": "vec_000006",
+    "topic_id": 0,
+    "x": 11.203872680664062,
+    "y": 3.091268301010132,
+    "embedding_index": 6,
+    "source_chunk_id": "chk_c4e26e681ad36e"
+  },
+  {
+    "vector_id": "vec_000007",
+    "topic_id": 0,
+    "x": 10.483651161193848,
+    "y": 2.9258594512939453,
+    "embedding_index": 7,
+    "source_chunk_id": "chk_55ea61d5870078"
+  },
+  {
+    "vector_id": "vec_000008",
+    "topic_id": 0,
+    "x": 9.41195011138916,
+    "y": 2.9519269466400146,
+    "embedding_index": 8,
+    "source_chunk_id": "chk_d8ec60b599f82f"
+  },
+  {
+    "vector_id": "vec_000009",
+    "topic_id": 0,
+    "x": 10.992728233337402,
+    "y": 3.8586294651031494,
+    "embedding_index": 9,
+    "source_chunk_id": "chk_adb42b97a080e4"
+  },
+  {
+    "vector_id": "vec_000010",
+    "topic_id": 0,
+    "x": 10.953898429870605,
+    "y": 3.868391752243042,
+    "embedding_index": 10,
+    "source_chunk_id": "chk_f51fe362e7bc56"
+  },
+  {
+    "vector_id": "vec_000011",
+    "topic_id": 0,
+    "x": 10.930662155151367,
+    "y": 3.8873958587646484,
+    "embedding_index": 11,
+    "source_chunk_id": "chk_58e6a9fb34512a"
+  },
+  {
+    "vector_id": "vec_000012",
+    "topic_id": 0,
+    "x": 10.9852294921875,
+    "y": 3.793790578842163,
+    "embedding_index": 12,
+    "source_chunk_id": "chk_294fd698cf3ac6"
+  },
+  {
+    "vector_id": "vec_000013",
+    "topic_id": 0,
+    "x": 10.539088249206543,
+    "y": 2.726895332336426,
+    "embedding_index": 13,
+    "source_chunk_id": "chk_c26b58f7c82c9a"
+  },
+  {
+    "vector_id": "vec_000014",
+    "topic_id": 0,
+    "x": 10.922472953796387,
+    "y": 2.400348663330078,
+    "embedding_index": 14,
+    "source_chunk_id": "chk_35f06705fa938f"
+  },
+  {
+    "vector_id": "vec_000015",
+    "topic_id": 0,
+    "x": 10.278858184814453,
+    "y": 2.6517021656036377,
+    "embedding_index": 15,
+    "source_chunk_id": "chk_c817e5f7d2b646"
+  },
+  {
+    "vector_id": "vec_000016",
+    "topic_id": 0,
+    "x": 9.808199882507324,
+    "y": 3.4040210247039795,
+    "embedding_index": 16,
+    "source_chunk_id": "chk_32f9692f69d0fe"
+  },
+  {
+    "vector_id": "vec_000017",
+    "topic_id": 0,
+    "x": 10.630538940429688,
+    "y": 2.8935275077819824,
+    "embedding_index": 17,
+    "source_chunk_id": "chk_b5864547fd553c"
+  },
+  {
+    "vector_id": "vec_000018",
+    "topic_id": 0,
+    "x": 10.885406494140625,
+    "y": 4.093013763427734,
+    "embedding_index": 18,
+    "source_chunk_id": "chk_70685ef19d1ca2"
+  },
+  {
+    "vector_id": "vec_000019",
+    "topic_id": 0,
+    "x": 11.045002937316895,
+    "y": 3.9986319541931152,
+    "embedding_index": 19,
+    "source_chunk_id": "chk_5f6988e6c00dbf"
+  },
+  {
+    "vector_id": "vec_000020",
+    "topic_id": 0,
+    "x": 11.148123741149902,
+    "y": 3.595780849456787,
+    "embedding_index": 20,
+    "source_chunk_id": "chk_577c49c501581c"
+  },
+  {
+    "vector_id": "vec_000021",
+    "topic_id": 0,
+    "x": 10.332221984863281,
+    "y": 3.5405657291412354,
+    "embedding_index": 21,
+    "source_chunk_id": "chk_df55b3d07c6976"
+  },
+  {
+    "vector_id": "vec_000022",
+    "topic_id": 0,
+    "x": 10.112468719482422,
+    "y": 2.547454833984375,
+    "embedding_index": 22,
+    "source_chunk_id": "chk_ef3c303ff21b62"
+  },
+  {
+    "vector_id": "vec_000023",
+    "topic_id": 0,
+    "x": 10.452179908752441,
+    "y": 2.4511423110961914,
+    "embedding_index": 23,
+    "source_chunk_id": "chk_deff2cfa6627f8"
+  },
+  {
+    "vector_id": "vec_000024",
+    "topic_id": 0,
+    "x": 10.333305358886719,
+    "y": 2.619152784347534,
+    "embedding_index": 24,
+    "source_chunk_id": "chk_c088cd12224bda"
+  },
+  {
+    "vector_id": "vec_000025",
+    "topic_id": 0,
+    "x": 10.339638710021973,
+    "y": 2.659642219543457,
+    "embedding_index": 25,
+    "source_chunk_id": "chk_5049738c45639a"
+  },
+  {
+    "vector_id": "vec_000026",
+    "topic_id": 0,
+    "x": 9.862666130065918,
+    "y": 2.9037322998046875,
+    "embedding_index": 26,
+    "source_chunk_id": "chk_6aa7f1dd32670c"
+  },
+  {
+    "vector_id": "vec_000027",
+    "topic_id": 0,
+    "x": 10.388253211975098,
+    "y": 5.875987529754639,
+    "embedding_index": 27,
+    "source_chunk_id": "chk_09f19e9f910afc"
+  },
+  {
+    "vector_id": "vec_000028",
+    "topic_id": 0,
+    "x": 10.368849754333496,
+    "y": 5.995350360870361,
+    "embedding_index": 28,
+    "source_chunk_id": "chk_4eee82996993b3"
+  },
+  {
+    "vector_id": "vec_000029",
+    "topic_id": 0,
+    "x": 10.333460807800293,
+    "y": 3.1756105422973633,
+    "embedding_index": 29,
+    "source_chunk_id": "chk_b3faeae86ca6ab"
+  },
+  {
+    "vector_id": "vec_000030",
+    "topic_id": 0,
+    "x": 11.261303901672363,
+    "y": 2.8212854862213135,
+    "embedding_index": 30,
+    "source_chunk_id": "chk_eed6162de83418"
+  },
+  {
+    "vector_id": "vec_000031",
+    "topic_id": 0,
+    "x": 10.27120304107666,
+    "y": 3.8130500316619873,
+    "embedding_index": 31,
+    "source_chunk_id": "chk_16dee52b6fc61c"
+  },
+  {
+    "vector_id": "vec_000032",
+    "topic_id": 0,
+    "x": 10.478514671325684,
+    "y": 3.890925884246826,
+    "embedding_index": 32,
+    "source_chunk_id": "chk_8c0d3f0409fe84"
+  },
+  {
+    "vector_id": "vec_000033",
+    "topic_id": 0,
+    "x": 10.298809051513672,
+    "y": 4.1457295417785645,
+    "embedding_index": 33,
+    "source_chunk_id": "chk_d987556d6999af"
+  },
+  {
+    "vector_id": "vec_000034",
+    "topic_id": 0,
+    "x": 10.489663124084473,
+    "y": 4.040525436401367,
+    "embedding_index": 34,
+    "source_chunk_id": "chk_bffe59c3f457bd"
+  },
+  {
+    "vector_id": "vec_000035",
+    "topic_id": 0,
+    "x": 10.334569931030273,
+    "y": 3.147299289703369,
+    "embedding_index": 35,
+    "source_chunk_id": "chk_253e3f96f5343b"
+  },
+  {
+    "vector_id": "vec_000036",
+    "topic_id": 0,
+    "x": 10.57023811340332,
+    "y": 3.2918810844421387,
+    "embedding_index": 36,
+    "source_chunk_id": "chk_1809f234b38371"
+  },
+  {
+    "vector_id": "vec_000037",
+    "topic_id": 0,
+    "x": 11.544876098632812,
+    "y": 4.264951705932617,
+    "embedding_index": 37,
+    "source_chunk_id": "chk_63ea2843409d5d"
+  },
+  {
+    "vector_id": "vec_000038",
+    "topic_id": 0,
+    "x": 11.206513404846191,
+    "y": 3.800715684890747,
+    "embedding_index": 38,
+    "source_chunk_id": "chk_c3c20fa86adcab"
+  },
+  {
+    "vector_id": "vec_000039",
+    "topic_id": 0,
+    "x": 11.447858810424805,
+    "y": 3.8289616107940674,
+    "embedding_index": 39,
+    "source_chunk_id": "chk_e0e1389b0a93e2"
+  },
+  {
+    "vector_id": "vec_000040",
+    "topic_id": 0,
+    "x": 10.300642013549805,
+    "y": 2.6632583141326904,
+    "embedding_index": 40,
+    "source_chunk_id": "chk_a2acbadfb10626"
+  },
+  {
+    "vector_id": "vec_000041",
+    "topic_id": 0,
+    "x": 9.626752853393555,
+    "y": 4.445789813995361,
+    "embedding_index": 41,
+    "source_chunk_id": "chk_e0fd960c04290d"
+  },
+  {
+    "vector_id": "vec_000042",
+    "topic_id": 0,
+    "x": 10.415383338928223,
+    "y": 3.2101941108703613,
+    "embedding_index": 42,
+    "source_chunk_id": "chk_a8b5681f85e6f1"
+  },
+  {
+    "vector_id": "vec_000043",
+    "topic_id": 0,
+    "x": 10.291680335998535,
+    "y": 3.1413369178771973,
+    "embedding_index": 43,
+    "source_chunk_id": "chk_b6e20e2bba7c81"
+  },
+  {
+    "vector_id": "vec_000044",
+    "topic_id": 0,
+    "x": 10.302824020385742,
+    "y": 3.130418539047241,
+    "embedding_index": 44,
+    "source_chunk_id": "chk_2cac6718501240"
+  },
+  {
+    "vector_id": "vec_000045",
+    "topic_id": 0,
+    "x": 10.337542533874512,
+    "y": 3.1572906970977783,
+    "embedding_index": 45,
+    "source_chunk_id": "chk_7e692c83756a2d"
+  },
+  {
+    "vector_id": "vec_000046",
+    "topic_id": 0,
+    "x": 11.578742980957031,
+    "y": 2.1695690155029297,
+    "embedding_index": 46,
+    "source_chunk_id": "chk_541b74eb4f762b"
+  },
+  {
+    "vector_id": "vec_000047",
+    "topic_id": 0,
+    "x": 11.708816528320312,
+    "y": 2.091137409210205,
+    "embedding_index": 47,
+    "source_chunk_id": "chk_e7c4066ee6ac71"
+  },
+  {
+    "vector_id": "vec_000048",
+    "topic_id": 0,
+    "x": 11.695540428161621,
+    "y": 2.125667095184326,
+    "embedding_index": 48,
+    "source_chunk_id": "chk_15733263261bc5"
+  },
+  {
+    "vector_id": "vec_000049",
+    "topic_id": 0,
+    "x": 11.48414421081543,
+    "y": 2.3080828189849854,
+    "embedding_index": 49,
+    "source_chunk_id": "chk_efb4b2d550f8b1"
+  },
+  {
+    "vector_id": "vec_000050",
+    "topic_id": 0,
+    "x": 11.631638526916504,
+    "y": 2.0727951526641846,
+    "embedding_index": 50,
+    "source_chunk_id": "chk_3a822ad3c5e431"
+  },
+  {
+    "vector_id": "vec_000051",
+    "topic_id": 0,
+    "x": 11.682889938354492,
+    "y": 2.1224257946014404,
+    "embedding_index": 51,
+    "source_chunk_id": "chk_032891ff0b1e60"
+  },
+  {
+    "vector_id": "vec_000052",
+    "topic_id": 0,
+    "x": 11.499199867248535,
+    "y": 2.1674413681030273,
+    "embedding_index": 52,
+    "source_chunk_id": "chk_c6ab8ee1979e53"
+  },
+  {
+    "vector_id": "vec_000053",
+    "topic_id": 0,
+    "x": 11.386007308959961,
+    "y": 2.388127326965332,
+    "embedding_index": 53,
+    "source_chunk_id": "chk_295d3c98d2a4cc"
+  },
+  {
+    "vector_id": "vec_000054",
+    "topic_id": 0,
+    "x": 10.922446250915527,
+    "y": 2.714586019515991,
+    "embedding_index": 54,
+    "source_chunk_id": "chk_9b7cb32fcea583"
+  },
+  {
+    "vector_id": "vec_000055",
+    "topic_id": 0,
+    "x": 11.34937858581543,
+    "y": 2.5078656673431396,
+    "embedding_index": 55,
+    "source_chunk_id": "chk_d34b308746b09d"
+  },
+  {
+    "vector_id": "vec_000056",
+    "topic_id": 0,
+    "x": 10.815657615661621,
+    "y": 2.7147326469421387,
+    "embedding_index": 56,
+    "source_chunk_id": "chk_6f5fbfab41af88"
+  },
+  {
+    "vector_id": "vec_000057",
+    "topic_id": 0,
+    "x": 11.955093383789062,
+    "y": 2.582836866378784,
+    "embedding_index": 57,
+    "source_chunk_id": "chk_18108b9adb90d6"
+  },
+  {
+    "vector_id": "vec_000058",
+    "topic_id": 0,
+    "x": 12.216094017028809,
+    "y": 2.5242562294006348,
+    "embedding_index": 58,
+    "source_chunk_id": "chk_a32a0aec4a5e9b"
+  },
+  {
+    "vector_id": "vec_000059",
+    "topic_id": 2,
+    "x": 13.866833686828613,
+    "y": 2.0176899433135986,
+    "embedding_index": 59,
+    "source_chunk_id": "chk_df6789a884f39b"
+  },
+  {
+    "vector_id": "vec_000060",
+    "topic_id": 2,
+    "x": 12.74661636352539,
+    "y": 2.4074151515960693,
+    "embedding_index": 60,
+    "source_chunk_id": "chk_2af3a29addf047"
+  },
+  {
+    "vector_id": "vec_000061",
+    "topic_id": 0,
+    "x": 11.944869995117188,
+    "y": 2.601036310195923,
+    "embedding_index": 61,
+    "source_chunk_id": "chk_e7682de5cb06b1"
+  },
+  {
+    "vector_id": "vec_000062",
+    "topic_id": 0,
+    "x": 10.865532875061035,
+    "y": 2.29097318649292,
+    "embedding_index": 62,
+    "source_chunk_id": "chk_d70f71cd0e9fe7"
+  },
+  {
+    "vector_id": "vec_000063",
+    "topic_id": 0,
+    "x": 11.126031875610352,
+    "y": 2.3635470867156982,
+    "embedding_index": 63,
+    "source_chunk_id": "chk_202aa66996a1a0"
+  },
+  {
+    "vector_id": "vec_000064",
+    "topic_id": 0,
+    "x": 10.800277709960938,
+    "y": 2.273314952850342,
+    "embedding_index": 64,
+    "source_chunk_id": "chk_53be99184ab21f"
+  },
+  {
+    "vector_id": "vec_000065",
+    "topic_id": 0,
+    "x": 10.778803825378418,
+    "y": 2.3033065795898438,
+    "embedding_index": 65,
+    "source_chunk_id": "chk_bdf07128c68310"
+  },
+  {
+    "vector_id": "vec_000066",
+    "topic_id": 0,
+    "x": 9.384137153625488,
+    "y": 2.8763906955718994,
+    "embedding_index": 66,
+    "source_chunk_id": "chk_9eb7d08e083a4b"
+  },
+  {
+    "vector_id": "vec_000067",
+    "topic_id": 0,
+    "x": 10.722502708435059,
+    "y": 2.343244791030884,
+    "embedding_index": 67,
+    "source_chunk_id": "chk_77613ad07f5d1f"
+  },
+  {
+    "vector_id": "vec_000068",
+    "topic_id": 0,
+    "x": 11.386021614074707,
+    "y": 2.4868199825286865,
+    "embedding_index": 68,
+    "source_chunk_id": "chk_de571fec732e96"
+  },
+  {
+    "vector_id": "vec_000069",
+    "topic_id": 0,
+    "x": 11.219292640686035,
+    "y": 2.4381353855133057,
+    "embedding_index": 69,
+    "source_chunk_id": "chk_e5245232ef49fc"
+  },
+  {
+    "vector_id": "vec_000070",
+    "topic_id": 0,
+    "x": 11.23483943939209,
+    "y": 2.4303407669067383,
+    "embedding_index": 70,
+    "source_chunk_id": "chk_cc76e52eab431e"
+  },
+  {
+    "vector_id": "vec_000071",
+    "topic_id": 0,
+    "x": 11.353007316589355,
+    "y": 2.4632513523101807,
+    "embedding_index": 71,
+    "source_chunk_id": "chk_fa7d68c3c7e146"
+  },
+  {
+    "vector_id": "vec_000072",
+    "topic_id": 0,
+    "x": 11.410303115844727,
+    "y": 2.5027754306793213,
+    "embedding_index": 72,
+    "source_chunk_id": "chk_db9961a6bed613"
+  },
+  {
+    "vector_id": "vec_000073",
+    "topic_id": 0,
+    "x": 11.77873706817627,
+    "y": 2.4162955284118652,
+    "embedding_index": 73,
+    "source_chunk_id": "chk_3a81e58518269f"
+  },
+  {
+    "vector_id": "vec_000074",
+    "topic_id": 0,
+    "x": 11.72479248046875,
+    "y": 2.176718235015869,
+    "embedding_index": 74,
+    "source_chunk_id": "chk_a6608251215621"
+  },
+  {
+    "vector_id": "vec_000075",
+    "topic_id": 0,
+    "x": 9.892895698547363,
+    "y": 3.5353431701660156,
+    "embedding_index": 75,
+    "source_chunk_id": "chk_a7feee92e38a73"
+  },
+  {
+    "vector_id": "vec_000076",
+    "topic_id": 0,
+    "x": 11.53579044342041,
+    "y": 2.516538381576538,
+    "embedding_index": 76,
+    "source_chunk_id": "chk_dee9d8bd40ea7b"
+  },
+  {
+    "vector_id": "vec_000077",
+    "topic_id": 0,
+    "x": 10.399934768676758,
+    "y": 4.043690204620361,
+    "embedding_index": 77,
+    "source_chunk_id": "chk_0eb5f3c922c64d"
+  },
+  {
+    "vector_id": "vec_000078",
+    "topic_id": 0,
+    "x": 10.476993560791016,
+    "y": 3.9682352542877197,
+    "embedding_index": 78,
+    "source_chunk_id": "chk_dfdf34ac91071a"
+  },
+  {
+    "vector_id": "vec_000079",
+    "topic_id": 0,
+    "x": 11.755762100219727,
+    "y": 2.175636053085327,
+    "embedding_index": 79,
+    "source_chunk_id": "chk_1e4529ec19829c"
+  },
+  {
+    "vector_id": "vec_000080",
+    "topic_id": 0,
+    "x": 11.716628074645996,
+    "y": 2.120802402496338,
+    "embedding_index": 80,
+    "source_chunk_id": "chk_119f32c640c456"
+  },
+  {
+    "vector_id": "vec_000081",
+    "topic_id": 0,
+    "x": 11.900545120239258,
+    "y": 2.6097052097320557,
+    "embedding_index": 81,
+    "source_chunk_id": "chk_7bc12ffa500dba"
+  },
+  {
+    "vector_id": "vec_000082",
+    "topic_id": 0,
+    "x": 11.709948539733887,
+    "y": 3.078037738800049,
+    "embedding_index": 82,
+    "source_chunk_id": "chk_df8d4c099aea5d"
+  },
+  {
+    "vector_id": "vec_000083",
+    "topic_id": 0,
+    "x": 11.697208404541016,
+    "y": 3.113931179046631,
+    "embedding_index": 83,
+    "source_chunk_id": "chk_b306ad894c199b"
+  },
+  {
+    "vector_id": "vec_000084",
+    "topic_id": 0,
+    "x": 11.735724449157715,
+    "y": 3.1643965244293213,
+    "embedding_index": 84,
+    "source_chunk_id": "chk_90be9ba6e11852"
+  },
+  {
+    "vector_id": "vec_000085",
+    "topic_id": 0,
+    "x": 11.609792709350586,
+    "y": 3.3831140995025635,
+    "embedding_index": 85,
+    "source_chunk_id": "chk_04925017ccb16c"
+  },
+  {
+    "vector_id": "vec_000086",
+    "topic_id": 0,
+    "x": 11.9161958694458,
+    "y": 4.660913944244385,
+    "embedding_index": 86,
+    "source_chunk_id": "chk_7b650e053c7d13"
+  },
+  {
+    "vector_id": "vec_000087",
+    "topic_id": 0,
+    "x": 11.894072532653809,
+    "y": 4.678799152374268,
+    "embedding_index": 87,
+    "source_chunk_id": "chk_e65171a997f7ad"
+  },
+  {
+    "vector_id": "vec_000088",
+    "topic_id": 0,
+    "x": 11.876029968261719,
+    "y": 4.7126970291137695,
+    "embedding_index": 88,
+    "source_chunk_id": "chk_3a392f3f32e978"
+  },
+  {
+    "vector_id": "vec_000089",
+    "topic_id": 0,
+    "x": 11.401704788208008,
+    "y": 5.08177375793457,
+    "embedding_index": 89,
+    "source_chunk_id": "chk_caacc6be669ab7"
+  },
+  {
+    "vector_id": "vec_000090",
+    "topic_id": 0,
+    "x": 11.342756271362305,
+    "y": 5.6537933349609375,
+    "embedding_index": 90,
+    "source_chunk_id": "chk_38f3a2ea605c99"
+  },
+  {
+    "vector_id": "vec_000091",
+    "topic_id": 0,
+    "x": 11.345413208007812,
+    "y": 5.655124187469482,
+    "embedding_index": 91,
+    "source_chunk_id": "chk_d4bc9a743a67dc"
+  },
+  {
+    "vector_id": "vec_000092",
+    "topic_id": 0,
+    "x": 11.327642440795898,
+    "y": 5.782358169555664,
+    "embedding_index": 92,
+    "source_chunk_id": "chk_e649f3f2947b57"
+  },
+  {
+    "vector_id": "vec_000093",
+    "topic_id": 0,
+    "x": 11.542444229125977,
+    "y": 5.195832252502441,
+    "embedding_index": 93,
+    "source_chunk_id": "chk_d9d997db993245"
+  },
+  {
+    "vector_id": "vec_000094",
+    "topic_id": 0,
+    "x": 10.798210144042969,
+    "y": 6.26352071762085,
+    "embedding_index": 94,
+    "source_chunk_id": "chk_51de498c6f1397"
+  },
+  {
+    "vector_id": "vec_000095",
+    "topic_id": 0,
+    "x": 10.87838077545166,
+    "y": 6.265132904052734,
+    "embedding_index": 95,
+    "source_chunk_id": "chk_a565682818eba8"
+  },
+  {
+    "vector_id": "vec_000096",
+    "topic_id": 0,
+    "x": 10.802971839904785,
+    "y": 6.409788608551025,
+    "embedding_index": 96,
+    "source_chunk_id": "chk_69e11aea39873d"
+  },
+  {
+    "vector_id": "vec_000097",
+    "topic_id": 0,
+    "x": 11.476649284362793,
+    "y": 4.5482025146484375,
+    "embedding_index": 97,
+    "source_chunk_id": "chk_7d615d7f0689ee"
+  },
+  {
+    "vector_id": "vec_000098",
+    "topic_id": 0,
+    "x": 11.76254653930664,
+    "y": 5.104959964752197,
+    "embedding_index": 98,
+    "source_chunk_id": "chk_6d62e0578a4990"
+  },
+  {
+    "vector_id": "vec_000099",
+    "topic_id": 0,
+    "x": 11.585711479187012,
+    "y": 4.616735935211182,
+    "embedding_index": 99,
+    "source_chunk_id": "chk_8c33b6bc5fa2c3"
+  },
+  {
+    "vector_id": "vec_000100",
+    "topic_id": 0,
+    "x": 11.243457794189453,
+    "y": 4.464632511138916,
+    "embedding_index": 100,
+    "source_chunk_id": "chk_12c352deb16509"
+  },
+  {
+    "vector_id": "vec_000101",
+    "topic_id": 0,
+    "x": 11.2415771484375,
+    "y": 4.500358581542969,
+    "embedding_index": 101,
+    "source_chunk_id": "chk_e918a6df77125d"
+  },
+  {
+    "vector_id": "vec_000102",
+    "topic_id": 0,
+    "x": 10.935408592224121,
+    "y": 4.613170623779297,
+    "embedding_index": 102,
+    "source_chunk_id": "chk_851ce9d8941d84"
+  },
+  {
+    "vector_id": "vec_000103",
+    "topic_id": 0,
+    "x": 10.81677532196045,
+    "y": 4.624048709869385,
+    "embedding_index": 103,
+    "source_chunk_id": "chk_3bf42f168b2f07"
+  },
+  {
+    "vector_id": "vec_000104",
+    "topic_id": 0,
+    "x": 10.896373748779297,
+    "y": 4.59163236618042,
+    "embedding_index": 104,
+    "source_chunk_id": "chk_8824eef566f63c"
+  },
+  {
+    "vector_id": "vec_000105",
+    "topic_id": 0,
+    "x": 10.432121276855469,
+    "y": 3.8089640140533447,
+    "embedding_index": 105,
+    "source_chunk_id": "chk_7717c95a49f16b"
+  },
+  {
+    "vector_id": "vec_000106",
+    "topic_id": 0,
+    "x": 10.46080207824707,
+    "y": 3.8204050064086914,
+    "embedding_index": 106,
+    "source_chunk_id": "chk_b24b50c37ec78f"
+  },
+  {
+    "vector_id": "vec_000107",
+    "topic_id": 0,
+    "x": 11.745283126831055,
+    "y": 4.607086181640625,
+    "embedding_index": 107,
+    "source_chunk_id": "chk_0697550e55972f"
+  },
+  {
+    "vector_id": "vec_000108",
+    "topic_id": 0,
+    "x": 11.766645431518555,
+    "y": 4.840627193450928,
+    "embedding_index": 108,
+    "source_chunk_id": "chk_bba1c6b0f30d35"
+  },
+  {
+    "vector_id": "vec_000109",
+    "topic_id": 0,
+    "x": 11.914267539978027,
+    "y": 5.22919225692749,
+    "embedding_index": 109,
+    "source_chunk_id": "chk_dc42665f0484ed"
+  },
+  {
+    "vector_id": "vec_000110",
+    "topic_id": 0,
+    "x": 11.639071464538574,
+    "y": 4.627151966094971,
+    "embedding_index": 110,
+    "source_chunk_id": "chk_73f7dd8a577cf1"
+  },
+  {
+    "vector_id": "vec_000111",
+    "topic_id": 0,
+    "x": 11.879294395446777,
+    "y": 5.213916301727295,
+    "embedding_index": 111,
+    "source_chunk_id": "chk_43cbc4126febad"
+  },
+  {
+    "vector_id": "vec_000112",
+    "topic_id": 0,
+    "x": 11.800024032592773,
+    "y": 4.953004360198975,
+    "embedding_index": 112,
+    "source_chunk_id": "chk_2dea0b9ac0f049"
+  },
+  {
+    "vector_id": "vec_000113",
+    "topic_id": 0,
+    "x": 11.769543647766113,
+    "y": 4.896512031555176,
+    "embedding_index": 113,
+    "source_chunk_id": "chk_8ca97bc9080de9"
+  },
+  {
+    "vector_id": "vec_000114",
+    "topic_id": 0,
+    "x": 11.790913581848145,
+    "y": 5.19462251663208,
+    "embedding_index": 114,
+    "source_chunk_id": "chk_60ea60983033da"
+  },
+  {
+    "vector_id": "vec_000115",
+    "topic_id": 0,
+    "x": 11.92099666595459,
+    "y": 5.272816181182861,
+    "embedding_index": 115,
+    "source_chunk_id": "chk_b22abfed49baf9"
+  },
+  {
+    "vector_id": "vec_000116",
+    "topic_id": 0,
+    "x": 11.909695625305176,
+    "y": 5.331828594207764,
+    "embedding_index": 116,
+    "source_chunk_id": "chk_e9fda59f1baaa8"
+  },
+  {
+    "vector_id": "vec_000117",
+    "topic_id": 0,
+    "x": 11.87116527557373,
+    "y": 5.112857818603516,
+    "embedding_index": 117,
+    "source_chunk_id": "chk_0fe833041352ea"
+  },
+  {
+    "vector_id": "vec_000118",
+    "topic_id": 0,
+    "x": 11.899125099182129,
+    "y": 5.272042751312256,
+    "embedding_index": 118,
+    "source_chunk_id": "chk_3425ca595f8f4a"
+  },
+  {
+    "vector_id": "vec_000119",
+    "topic_id": 0,
+    "x": 11.921174049377441,
+    "y": 5.248330116271973,
+    "embedding_index": 119,
+    "source_chunk_id": "chk_f9c5247180baab"
+  },
+  {
+    "vector_id": "vec_000120",
+    "topic_id": 0,
+    "x": 11.71583366394043,
+    "y": 4.695890426635742,
+    "embedding_index": 120,
+    "source_chunk_id": "chk_626c1a6384049a"
+  },
+  {
+    "vector_id": "vec_000121",
+    "topic_id": 0,
+    "x": 11.542608261108398,
+    "y": 4.630979537963867,
+    "embedding_index": 121,
+    "source_chunk_id": "chk_92ae78cf7efdcb"
+  },
+  {
+    "vector_id": "vec_000122",
+    "topic_id": 0,
+    "x": 10.324037551879883,
+    "y": 4.322426795959473,
+    "embedding_index": 122,
+    "source_chunk_id": "chk_994b76276c72e3"
+  },
+  {
+    "vector_id": "vec_000123",
+    "topic_id": 0,
+    "x": 10.955374717712402,
+    "y": 4.508917331695557,
+    "embedding_index": 123,
+    "source_chunk_id": "chk_028f58792265be"
+  },
+  {
+    "vector_id": "vec_000124",
+    "topic_id": 0,
+    "x": 10.611486434936523,
+    "y": 4.782538414001465,
+    "embedding_index": 124,
+    "source_chunk_id": "chk_dbff4d12988c3e"
+  },
+  {
+    "vector_id": "vec_000125",
+    "topic_id": 0,
+    "x": 10.875421524047852,
+    "y": 4.701951503753662,
+    "embedding_index": 125,
+    "source_chunk_id": "chk_0ba03d76fcb83c"
+  },
+  {
+    "vector_id": "vec_000126",
+    "topic_id": 0,
+    "x": 10.99389934539795,
+    "y": 4.405167102813721,
+    "embedding_index": 126,
+    "source_chunk_id": "chk_ad7759e11d63fd"
+  },
+  {
+    "vector_id": "vec_000127",
+    "topic_id": 0,
+    "x": 10.873193740844727,
+    "y": 4.573122978210449,
+    "embedding_index": 127,
+    "source_chunk_id": "chk_d27d45f5b66c42"
+  },
+  {
+    "vector_id": "vec_000128",
+    "topic_id": 0,
+    "x": 11.090584754943848,
+    "y": 4.348982334136963,
+    "embedding_index": 128,
+    "source_chunk_id": "chk_2e8d3603315c7a"
+  },
+  {
+    "vector_id": "vec_000129",
+    "topic_id": 0,
+    "x": 9.488973617553711,
+    "y": 3.5442709922790527,
+    "embedding_index": 129,
+    "source_chunk_id": "chk_9df9df6f5ff299"
+  },
+  {
+    "vector_id": "vec_000130",
+    "topic_id": 0,
+    "x": 10.039277076721191,
+    "y": 4.803807735443115,
+    "embedding_index": 130,
+    "source_chunk_id": "chk_6ca65093568756"
+  },
+  {
+    "vector_id": "vec_000131",
+    "topic_id": 0,
+    "x": 11.239224433898926,
+    "y": 3.818692684173584,
+    "embedding_index": 131,
+    "source_chunk_id": "chk_9b7d9115fbc664"
+  },
+  {
+    "vector_id": "vec_000132",
+    "topic_id": 0,
+    "x": 10.285897254943848,
+    "y": 4.294925212860107,
+    "embedding_index": 132,
+    "source_chunk_id": "chk_b2ba5d7e74a152"
+  },
+  {
+    "vector_id": "vec_000133",
+    "topic_id": 0,
+    "x": 10.536911010742188,
+    "y": 4.588934898376465,
+    "embedding_index": 133,
+    "source_chunk_id": "chk_d80088c0d1ba31"
+  },
+  {
+    "vector_id": "vec_000134",
+    "topic_id": 0,
+    "x": 10.630592346191406,
+    "y": 4.789655685424805,
+    "embedding_index": 134,
+    "source_chunk_id": "chk_f3d849a0209cdf"
+  },
+  {
+    "vector_id": "vec_000135",
+    "topic_id": 0,
+    "x": 10.794512748718262,
+    "y": 4.71321439743042,
+    "embedding_index": 135,
+    "source_chunk_id": "chk_bc6a576b270607"
+  },
+  {
+    "vector_id": "vec_000136",
+    "topic_id": 0,
+    "x": 10.711259841918945,
+    "y": 4.748905658721924,
+    "embedding_index": 136,
+    "source_chunk_id": "chk_af0d5052d16e69"
+  },
+  {
+    "vector_id": "vec_000137",
+    "topic_id": 0,
+    "x": 10.60832691192627,
+    "y": 5.2885332107543945,
+    "embedding_index": 137,
+    "source_chunk_id": "chk_09f279ac3ca2f5"
+  },
+  {
+    "vector_id": "vec_000138",
+    "topic_id": 0,
+    "x": 10.179708480834961,
+    "y": 5.3297529220581055,
+    "embedding_index": 138,
+    "source_chunk_id": "chk_ea1e81003ddaf2"
+  },
+  {
+    "vector_id": "vec_000139",
+    "topic_id": 0,
+    "x": 10.028003692626953,
+    "y": 3.0433783531188965,
+    "embedding_index": 139,
+    "source_chunk_id": "chk_4176dd2aaf76a1"
+  },
+  {
+    "vector_id": "vec_000140",
+    "topic_id": 0,
+    "x": 10.753747940063477,
+    "y": 6.2134599685668945,
+    "embedding_index": 140,
+    "source_chunk_id": "chk_bfa1975563733d"
+  },
+  {
+    "vector_id": "vec_000141",
+    "topic_id": 0,
+    "x": 10.763581275939941,
+    "y": 6.274043560028076,
+    "embedding_index": 141,
+    "source_chunk_id": "chk_3f2c35da1cfa8c"
+  },
+  {
+    "vector_id": "vec_000142",
+    "topic_id": 0,
+    "x": 10.835763931274414,
+    "y": 6.03415584564209,
+    "embedding_index": 142,
+    "source_chunk_id": "chk_20d1d784333738"
+  },
+  {
+    "vector_id": "vec_000143",
+    "topic_id": 0,
+    "x": 10.793901443481445,
+    "y": 6.151436805725098,
+    "embedding_index": 143,
+    "source_chunk_id": "chk_961041e920358a"
+  },
+  {
+    "vector_id": "vec_000144",
+    "topic_id": 0,
+    "x": 10.693940162658691,
+    "y": 6.3993096351623535,
+    "embedding_index": 144,
+    "source_chunk_id": "chk_0f0d9e3bca0fee"
+  },
+  {
+    "vector_id": "vec_000145",
+    "topic_id": 0,
+    "x": 10.742347717285156,
+    "y": 6.3655805587768555,
+    "embedding_index": 145,
+    "source_chunk_id": "chk_5311ae88149f48"
+  },
+  {
+    "vector_id": "vec_000146",
+    "topic_id": 0,
+    "x": 10.658370971679688,
+    "y": 6.259847640991211,
+    "embedding_index": 146,
+    "source_chunk_id": "chk_eac96cf7a081d0"
+  },
+  {
+    "vector_id": "vec_000147",
+    "topic_id": 0,
+    "x": 10.64575481414795,
+    "y": 6.14902925491333,
+    "embedding_index": 147,
+    "source_chunk_id": "chk_0d32d8cf0e71ce"
+  },
+  {
+    "vector_id": "vec_000148",
+    "topic_id": 0,
+    "x": 10.651459693908691,
+    "y": 6.3716583251953125,
+    "embedding_index": 148,
+    "source_chunk_id": "chk_234ce356c627ab"
+  },
+  {
+    "vector_id": "vec_000149",
+    "topic_id": 0,
+    "x": 10.7020845413208,
+    "y": 6.375548839569092,
+    "embedding_index": 149,
+    "source_chunk_id": "chk_9f9b91c505bb60"
+  },
+  {
+    "vector_id": "vec_000150",
+    "topic_id": 0,
+    "x": 10.720527648925781,
+    "y": 6.383767604827881,
+    "embedding_index": 150,
+    "source_chunk_id": "chk_b8f2b38d6b60ab"
+  },
+  {
+    "vector_id": "vec_000151",
+    "topic_id": 0,
+    "x": 10.836567878723145,
+    "y": 5.774657249450684,
+    "embedding_index": 151,
+    "source_chunk_id": "chk_57f7c838a7d0ed"
+  },
+  {
+    "vector_id": "vec_000152",
+    "topic_id": 0,
+    "x": 11.91228199005127,
+    "y": 4.613885402679443,
+    "embedding_index": 152,
+    "source_chunk_id": "chk_1ea0bc3d934d42"
+  },
+  {
+    "vector_id": "vec_000153",
+    "topic_id": 0,
+    "x": 10.517505645751953,
+    "y": 6.016451358795166,
+    "embedding_index": 153,
+    "source_chunk_id": "chk_dfc7ee10d9abb9"
+  },
+  {
+    "vector_id": "vec_000154",
+    "topic_id": 0,
+    "x": 10.933436393737793,
+    "y": 5.520370006561279,
+    "embedding_index": 154,
+    "source_chunk_id": "chk_922e07b68a012c"
+  },
+  {
+    "vector_id": "vec_000155",
+    "topic_id": 0,
+    "x": 11.94010066986084,
+    "y": 4.661208152770996,
+    "embedding_index": 155,
+    "source_chunk_id": "chk_8a985676cae9a6"
+  },
+  {
+    "vector_id": "vec_000156",
+    "topic_id": 0,
+    "x": 11.504279136657715,
+    "y": 3.3235528469085693,
+    "embedding_index": 156,
+    "source_chunk_id": "chk_8384981aae7c7a"
+  },
+  {
+    "vector_id": "vec_000157",
+    "topic_id": 0,
+    "x": 10.25374984741211,
+    "y": 5.399456024169922,
+    "embedding_index": 157,
+    "source_chunk_id": "chk_ab8e27e3a74787"
+  },
+  {
+    "vector_id": "vec_000158",
+    "topic_id": 0,
+    "x": 10.858894348144531,
+    "y": 5.863950729370117,
+    "embedding_index": 158,
+    "source_chunk_id": "chk_ce4614170e03fc"
+  },
+  {
+    "vector_id": "vec_000159",
+    "topic_id": 0,
+    "x": 10.860939979553223,
+    "y": 5.734846591949463,
+    "embedding_index": 159,
+    "source_chunk_id": "chk_548eeb7fdb135c"
+  },
+  {
+    "vector_id": "vec_000160",
+    "topic_id": 0,
+    "x": 10.395805358886719,
+    "y": 2.87353253364563,
+    "embedding_index": 160,
+    "source_chunk_id": "chk_aae22c18006d23"
+  },
+  {
+    "vector_id": "vec_000161",
+    "topic_id": 0,
+    "x": 9.833074569702148,
+    "y": 2.335683584213257,
+    "embedding_index": 161,
+    "source_chunk_id": "chk_38559bcf5d63be"
+  },
+  {
+    "vector_id": "vec_000162",
+    "topic_id": 0,
+    "x": 9.290533065795898,
+    "y": 2.347438335418701,
+    "embedding_index": 162,
+    "source_chunk_id": "chk_92d542f669fe58"
+  },
+  {
+    "vector_id": "vec_000163",
+    "topic_id": 0,
+    "x": 9.465825080871582,
+    "y": 2.3042309284210205,
+    "embedding_index": 163,
+    "source_chunk_id": "chk_8362fb6277d26a"
+  },
+  {
+    "vector_id": "vec_000164",
+    "topic_id": 0,
+    "x": 9.627469062805176,
+    "y": 2.5059330463409424,
+    "embedding_index": 164,
+    "source_chunk_id": "chk_803387a10af721"
+  },
+  {
+    "vector_id": "vec_000165",
+    "topic_id": 0,
+    "x": 9.256101608276367,
+    "y": 2.4471280574798584,
+    "embedding_index": 165,
+    "source_chunk_id": "chk_9c2e3e776f8886"
+  },
+  {
+    "vector_id": "vec_000166",
+    "topic_id": 0,
+    "x": 9.688530921936035,
+    "y": 2.4823858737945557,
+    "embedding_index": 166,
+    "source_chunk_id": "chk_abb5d8f089b13a"
+  },
+  {
+    "vector_id": "vec_000167",
+    "topic_id": 0,
+    "x": 9.510110855102539,
+    "y": 2.5440635681152344,
+    "embedding_index": 167,
+    "source_chunk_id": "chk_8fca931cda90e2"
+  },
+  {
+    "vector_id": "vec_000168",
+    "topic_id": 0,
+    "x": 9.633271217346191,
+    "y": 2.5717709064483643,
+    "embedding_index": 168,
+    "source_chunk_id": "chk_30e4d336870c32"
+  },
+  {
+    "vector_id": "vec_000169",
+    "topic_id": 0,
+    "x": 9.526062965393066,
+    "y": 2.285170078277588,
+    "embedding_index": 169,
+    "source_chunk_id": "chk_db5103a52382f5"
+  },
+  {
+    "vector_id": "vec_000170",
+    "topic_id": 0,
+    "x": 9.266678810119629,
+    "y": 2.4033303260803223,
+    "embedding_index": 170,
+    "source_chunk_id": "chk_94d42b05d804ad"
+  },
+  {
+    "vector_id": "vec_000171",
+    "topic_id": 0,
+    "x": 9.348459243774414,
+    "y": 2.3149116039276123,
+    "embedding_index": 171,
+    "source_chunk_id": "chk_0397cbe1b05390"
+  },
+  {
+    "vector_id": "vec_000172",
+    "topic_id": 0,
+    "x": 9.89243221282959,
+    "y": 2.6471381187438965,
+    "embedding_index": 172,
+    "source_chunk_id": "chk_3254668891c0ad"
+  },
+  {
+    "vector_id": "vec_000173",
+    "topic_id": 0,
+    "x": 9.481819152832031,
+    "y": 2.3109166622161865,
+    "embedding_index": 173,
+    "source_chunk_id": "chk_0066d3efa852c0"
+  },
+  {
+    "vector_id": "vec_000174",
+    "topic_id": 0,
+    "x": 10.399979591369629,
+    "y": 5.968489646911621,
+    "embedding_index": 174,
+    "source_chunk_id": "chk_e5f261e2ec88ca"
+  },
+  {
+    "vector_id": "vec_000175",
+    "topic_id": 0,
+    "x": 9.816548347473145,
+    "y": 2.4490842819213867,
+    "embedding_index": 175,
+    "source_chunk_id": "chk_a81c8d9fbfd247"
+  },
+  {
+    "vector_id": "vec_000176",
+    "topic_id": 0,
+    "x": 10.345457077026367,
+    "y": 5.797765731811523,
+    "embedding_index": 176,
+    "source_chunk_id": "chk_4c27f260ccbbd7"
+  },
+  {
+    "vector_id": "vec_000177",
+    "topic_id": 0,
+    "x": 10.696176528930664,
+    "y": 6.482981204986572,
+    "embedding_index": 177,
+    "source_chunk_id": "chk_28308211170d07"
+  },
+  {
+    "vector_id": "vec_000178",
+    "topic_id": 0,
+    "x": 9.894021034240723,
+    "y": 2.5610671043395996,
+    "embedding_index": 178,
+    "source_chunk_id": "chk_404db1a869bb7b"
+  },
+  {
+    "vector_id": "vec_000179",
+    "topic_id": 0,
+    "x": 9.390998840332031,
+    "y": 2.4785773754119873,
+    "embedding_index": 179,
+    "source_chunk_id": "chk_e9796d48c62dd8"
+  },
+  {
+    "vector_id": "vec_000180",
+    "topic_id": 0,
+    "x": 9.657980918884277,
+    "y": 2.66056489944458,
+    "embedding_index": 180,
+    "source_chunk_id": "chk_3eecb490054f04"
+  },
+  {
+    "vector_id": "vec_000181",
+    "topic_id": 0,
+    "x": 9.282278060913086,
+    "y": 2.3035717010498047,
+    "embedding_index": 181,
+    "source_chunk_id": "chk_d701a4b15622f2"
+  },
+  {
+    "vector_id": "vec_000182",
+    "topic_id": 0,
+    "x": 10.368130683898926,
+    "y": 5.641481399536133,
+    "embedding_index": 182,
+    "source_chunk_id": "chk_71d63e252d24da"
+  },
+  {
+    "vector_id": "vec_000183",
+    "topic_id": 0,
+    "x": 9.913740158081055,
+    "y": 2.410414457321167,
+    "embedding_index": 183,
+    "source_chunk_id": "chk_4e0474fe2720cc"
+  },
+  {
+    "vector_id": "vec_000184",
+    "topic_id": 0,
+    "x": 9.697725296020508,
+    "y": 2.436565637588501,
+    "embedding_index": 184,
+    "source_chunk_id": "chk_95ec220f68a571"
+  },
+  {
+    "vector_id": "vec_000185",
+    "topic_id": 0,
+    "x": 10.006536483764648,
+    "y": 2.739168405532837,
+    "embedding_index": 185,
+    "source_chunk_id": "chk_adc3a42d703945"
+  },
+  {
+    "vector_id": "vec_000186",
+    "topic_id": 0,
+    "x": 9.168604850769043,
+    "y": 2.6884496212005615,
+    "embedding_index": 186,
+    "source_chunk_id": "chk_131bf656249be8"
+  },
+  {
+    "vector_id": "vec_000187",
+    "topic_id": 0,
+    "x": 9.039334297180176,
+    "y": 2.988062620162964,
+    "embedding_index": 187,
+    "source_chunk_id": "chk_c87af741533db6"
+  },
+  {
+    "vector_id": "vec_000188",
+    "topic_id": 0,
+    "x": 9.207098960876465,
+    "y": 2.75480580329895,
+    "embedding_index": 188,
+    "source_chunk_id": "chk_eaefdcd7a5b2c8"
+  },
+  {
+    "vector_id": "vec_000189",
+    "topic_id": 0,
+    "x": 9.129915237426758,
+    "y": 3.0101115703582764,
+    "embedding_index": 189,
+    "source_chunk_id": "chk_7e33d225f164bd"
+  },
+  {
+    "vector_id": "vec_000190",
+    "topic_id": 0,
+    "x": 9.2691650390625,
+    "y": 2.7419474124908447,
+    "embedding_index": 190,
+    "source_chunk_id": "chk_f418fbc6ec768e"
+  },
+  {
+    "vector_id": "vec_000191",
+    "topic_id": 0,
+    "x": 8.99376106262207,
+    "y": 3.0708091259002686,
+    "embedding_index": 191,
+    "source_chunk_id": "chk_17629abd3b6694"
+  },
+  {
+    "vector_id": "vec_000192",
+    "topic_id": 0,
+    "x": 9.543050765991211,
+    "y": 3.0431432723999023,
+    "embedding_index": 192,
+    "source_chunk_id": "chk_9c7c40792fd913"
+  },
+  {
+    "vector_id": "vec_000193",
+    "topic_id": 0,
+    "x": 9.368767738342285,
+    "y": 3.228405714035034,
+    "embedding_index": 193,
+    "source_chunk_id": "chk_5d2857c5328236"
+  },
+  {
+    "vector_id": "vec_000194",
+    "topic_id": 0,
+    "x": 9.1801118850708,
+    "y": 2.821521520614624,
+    "embedding_index": 194,
+    "source_chunk_id": "chk_fd610e321b89cc"
+  },
+  {
+    "vector_id": "vec_000195",
+    "topic_id": 0,
+    "x": 9.015178680419922,
+    "y": 3.104954957962036,
+    "embedding_index": 195,
+    "source_chunk_id": "chk_2804743fb43ff1"
+  },
+  {
+    "vector_id": "vec_000196",
+    "topic_id": 0,
+    "x": 9.081113815307617,
+    "y": 3.087268114089966,
+    "embedding_index": 196,
+    "source_chunk_id": "chk_26cd1183c062ee"
+  },
+  {
+    "vector_id": "vec_000197",
+    "topic_id": 0,
+    "x": 9.204111099243164,
+    "y": 3.0274224281311035,
+    "embedding_index": 197,
+    "source_chunk_id": "chk_a1568adf8ffa1c"
+  },
+  {
+    "vector_id": "vec_000198",
+    "topic_id": 0,
+    "x": 9.67697525024414,
+    "y": 3.134404182434082,
+    "embedding_index": 198,
+    "source_chunk_id": "chk_5aef3422819857"
+  },
+  {
+    "vector_id": "vec_000199",
+    "topic_id": 0,
+    "x": 9.86391830444336,
+    "y": 2.963759422302246,
+    "embedding_index": 199,
+    "source_chunk_id": "chk_bd4a05269187d0"
+  },
+  {
+    "vector_id": "vec_000200",
+    "topic_id": 0,
+    "x": 9.014348030090332,
+    "y": 3.0719072818756104,
+    "embedding_index": 200,
+    "source_chunk_id": "chk_e3c26496892c2f"
+  },
+  {
+    "vector_id": "vec_000201",
+    "topic_id": 0,
+    "x": 9.374276161193848,
+    "y": 3.1904263496398926,
+    "embedding_index": 201,
+    "source_chunk_id": "chk_503f38941ff339"
+  },
+  {
+    "vector_id": "vec_000202",
+    "topic_id": 0,
+    "x": 9.763954162597656,
+    "y": 3.7765307426452637,
+    "embedding_index": 202,
+    "source_chunk_id": "chk_4b327355913a69"
+  },
+  {
+    "vector_id": "vec_000203",
+    "topic_id": 0,
+    "x": 10.621113777160645,
+    "y": 3.7245988845825195,
+    "embedding_index": 203,
+    "source_chunk_id": "chk_143603de7db8b2"
+  },
+  {
+    "vector_id": "vec_000204",
+    "topic_id": 0,
+    "x": 10.076312065124512,
+    "y": 4.835683822631836,
+    "embedding_index": 204,
+    "source_chunk_id": "chk_65b85e20fd0775"
+  },
+  {
+    "vector_id": "vec_000205",
+    "topic_id": 0,
+    "x": 10.152874946594238,
+    "y": 4.103357791900635,
+    "embedding_index": 205,
+    "source_chunk_id": "chk_c0b456348da489"
+  },
+  {
+    "vector_id": "vec_000206",
+    "topic_id": 0,
+    "x": 9.830829620361328,
+    "y": 3.9958736896514893,
+    "embedding_index": 206,
+    "source_chunk_id": "chk_43d6f9b72a242a"
+  },
+  {
+    "vector_id": "vec_000207",
+    "topic_id": 0,
+    "x": 10.083854675292969,
+    "y": 4.256595611572266,
+    "embedding_index": 207,
+    "source_chunk_id": "chk_95f90df5dbe426"
+  },
+  {
+    "vector_id": "vec_000208",
+    "topic_id": 0,
+    "x": 9.778400421142578,
+    "y": 4.006186485290527,
+    "embedding_index": 208,
+    "source_chunk_id": "chk_b1675b52ac52c2"
+  },
+  {
+    "vector_id": "vec_000209",
+    "topic_id": 0,
+    "x": 9.666997909545898,
+    "y": 4.038274765014648,
+    "embedding_index": 209,
+    "source_chunk_id": "chk_7950fbce311605"
+  },
+  {
+    "vector_id": "vec_000210",
+    "topic_id": 0,
+    "x": 10.191303253173828,
+    "y": 4.221579074859619,
+    "embedding_index": 210,
+    "source_chunk_id": "chk_0dad6df38ecb42"
+  },
+  {
+    "vector_id": "vec_000211",
+    "topic_id": 0,
+    "x": 9.28526782989502,
+    "y": 4.506171703338623,
+    "embedding_index": 211,
+    "source_chunk_id": "chk_d6723b9ff279f6"
+  },
+  {
+    "vector_id": "vec_000212",
+    "topic_id": 1,
+    "x": 7.914487838745117,
+    "y": 7.271615505218506,
+    "embedding_index": 212,
+    "source_chunk_id": "chk_475929080d2956"
+  },
+  {
+    "vector_id": "vec_000213",
+    "topic_id": 0,
+    "x": 9.04426097869873,
+    "y": 4.68209981918335,
+    "embedding_index": 213,
+    "source_chunk_id": "chk_a151a131844cb5"
+  },
+  {
+    "vector_id": "vec_000214",
+    "topic_id": 0,
+    "x": 9.305910110473633,
+    "y": 4.325314044952393,
+    "embedding_index": 214,
+    "source_chunk_id": "chk_17abb9266efee3"
+  },
+  {
+    "vector_id": "vec_000215",
+    "topic_id": 0,
+    "x": 9.286567687988281,
+    "y": 4.357333660125732,
+    "embedding_index": 215,
+    "source_chunk_id": "chk_a6f6016c05f88a"
+  },
+  {
+    "vector_id": "vec_000216",
+    "topic_id": 0,
+    "x": 9.239974975585938,
+    "y": 4.383824825286865,
+    "embedding_index": 216,
+    "source_chunk_id": "chk_f62c5b03230326"
+  },
+  {
+    "vector_id": "vec_000217",
+    "topic_id": 0,
+    "x": 9.468449592590332,
+    "y": 4.733758926391602,
+    "embedding_index": 217,
+    "source_chunk_id": "chk_f4aeaee3d55bc1"
+  },
+  {
+    "vector_id": "vec_000218",
+    "topic_id": 0,
+    "x": 9.169894218444824,
+    "y": 4.912023544311523,
+    "embedding_index": 218,
+    "source_chunk_id": "chk_827dc0e9af764d"
+  },
+  {
+    "vector_id": "vec_000219",
+    "topic_id": 0,
+    "x": 9.01733112335205,
+    "y": 4.718233108520508,
+    "embedding_index": 219,
+    "source_chunk_id": "chk_b137e3d5b94a51"
+  },
+  {
+    "vector_id": "vec_000220",
+    "topic_id": 0,
+    "x": 9.40493392944336,
+    "y": 4.565414905548096,
+    "embedding_index": 220,
+    "source_chunk_id": "chk_9323c8d90e4489"
+  },
+  {
+    "vector_id": "vec_000221",
+    "topic_id": 0,
+    "x": 9.258048057556152,
+    "y": 4.028988361358643,
+    "embedding_index": 221,
+    "source_chunk_id": "chk_7588e293153bb9"
+  },
+  {
+    "vector_id": "vec_000222",
+    "topic_id": 0,
+    "x": 9.257399559020996,
+    "y": 4.530704498291016,
+    "embedding_index": 222,
+    "source_chunk_id": "chk_eb6f95bfe0a459"
+  },
+  {
+    "vector_id": "vec_000223",
+    "topic_id": 0,
+    "x": 9.557458877563477,
+    "y": 4.489935874938965,
+    "embedding_index": 223,
+    "source_chunk_id": "chk_f0cebcf12b4f2b"
+  },
+  {
+    "vector_id": "vec_000224",
+    "topic_id": 0,
+    "x": 9.562129974365234,
+    "y": 4.648101329803467,
+    "embedding_index": 224,
+    "source_chunk_id": "chk_b780ce2ec5e284"
+  },
+  {
+    "vector_id": "vec_000225",
+    "topic_id": 0,
+    "x": 9.4396390914917,
+    "y": 4.417818546295166,
+    "embedding_index": 225,
+    "source_chunk_id": "chk_56e14800bd053e"
+  },
+  {
+    "vector_id": "vec_000226",
+    "topic_id": 0,
+    "x": 9.659570693969727,
+    "y": 4.333560466766357,
+    "embedding_index": 226,
+    "source_chunk_id": "chk_0aa96c9806441b"
+  },
+  {
+    "vector_id": "vec_000227",
+    "topic_id": 0,
+    "x": 9.996305465698242,
+    "y": 4.411256313323975,
+    "embedding_index": 227,
+    "source_chunk_id": "chk_e153d9dbe628ee"
+  },
+  {
+    "vector_id": "vec_000228",
+    "topic_id": 0,
+    "x": 9.986408233642578,
+    "y": 4.388042449951172,
+    "embedding_index": 228,
+    "source_chunk_id": "chk_d79b1e74894f72"
+  },
+  {
+    "vector_id": "vec_000229",
+    "topic_id": 0,
+    "x": 9.900420188903809,
+    "y": 4.538834571838379,
+    "embedding_index": 229,
+    "source_chunk_id": "chk_4e65013eb8c5dd"
+  },
+  {
+    "vector_id": "vec_000230",
+    "topic_id": 0,
+    "x": 9.033256530761719,
+    "y": 3.4789388179779053,
+    "embedding_index": 230,
+    "source_chunk_id": "chk_9a77a49d178a66"
+  },
+  {
+    "vector_id": "vec_000231",
+    "topic_id": 0,
+    "x": 9.069539070129395,
+    "y": 3.369231700897217,
+    "embedding_index": 231,
+    "source_chunk_id": "chk_d4b9dcdd89632e"
+  },
+  {
+    "vector_id": "vec_000232",
+    "topic_id": 0,
+    "x": 9.013071060180664,
+    "y": 3.512538194656372,
+    "embedding_index": 232,
+    "source_chunk_id": "chk_978cc88b380fbf"
+  },
+  {
+    "vector_id": "vec_000233",
+    "topic_id": 0,
+    "x": 9.7325439453125,
+    "y": 3.4565651416778564,
+    "embedding_index": 233,
+    "source_chunk_id": "chk_035a236b346620"
+  },
+  {
+    "vector_id": "vec_000234",
+    "topic_id": 0,
+    "x": 9.121959686279297,
+    "y": 2.7767128944396973,
+    "embedding_index": 234,
+    "source_chunk_id": "chk_8cef4955513210"
+  },
+  {
+    "vector_id": "vec_000235",
+    "topic_id": 0,
+    "x": 8.995882034301758,
+    "y": 3.4552547931671143,
+    "embedding_index": 235,
+    "source_chunk_id": "chk_2a4f95c6024425"
+  },
+  {
+    "vector_id": "vec_000236",
+    "topic_id": 0,
+    "x": 9.376279830932617,
+    "y": 3.60241961479187,
+    "embedding_index": 236,
+    "source_chunk_id": "chk_9fda84fdc92893"
+  },
+  {
+    "vector_id": "vec_000237",
+    "topic_id": 0,
+    "x": 9.013969421386719,
+    "y": 3.4666271209716797,
+    "embedding_index": 237,
+    "source_chunk_id": "chk_f4315c39dfab1f"
+  },
+  {
+    "vector_id": "vec_000238",
+    "topic_id": 0,
+    "x": 9.399449348449707,
+    "y": 4.562512397766113,
+    "embedding_index": 238,
+    "source_chunk_id": "chk_801575f282a52a"
+  },
+  {
+    "vector_id": "vec_000239",
+    "topic_id": 0,
+    "x": 9.26370906829834,
+    "y": 4.122547626495361,
+    "embedding_index": 239,
+    "source_chunk_id": "chk_a20939e3cb56cc"
+  },
+  {
+    "vector_id": "vec_000240",
+    "topic_id": 0,
+    "x": 8.902040481567383,
+    "y": 4.379016399383545,
+    "embedding_index": 240,
+    "source_chunk_id": "chk_06c3bef50d8087"
+  },
+  {
+    "vector_id": "vec_000241",
+    "topic_id": 0,
+    "x": 8.881587028503418,
+    "y": 4.421627044677734,
+    "embedding_index": 241,
+    "source_chunk_id": "chk_c3004ba75ca502"
+  },
+  {
+    "vector_id": "vec_000242",
+    "topic_id": 0,
+    "x": 9.108748435974121,
+    "y": 4.718812942504883,
+    "embedding_index": 242,
+    "source_chunk_id": "chk_3b30fe98c676cb"
+  },
+  {
+    "vector_id": "vec_000243",
+    "topic_id": 0,
+    "x": 8.868502616882324,
+    "y": 4.407086372375488,
+    "embedding_index": 243,
+    "source_chunk_id": "chk_270f38305d95b5"
+  },
+  {
+    "vector_id": "vec_000244",
+    "topic_id": 0,
+    "x": 8.932016372680664,
+    "y": 4.363612651824951,
+    "embedding_index": 244,
+    "source_chunk_id": "chk_d07e6fa4bd292c"
+  },
+  {
+    "vector_id": "vec_000245",
+    "topic_id": 0,
+    "x": 9.435742378234863,
+    "y": 4.200991153717041,
+    "embedding_index": 245,
+    "source_chunk_id": "chk_7f787a1666e1f1"
+  },
+  {
+    "vector_id": "vec_000246",
+    "topic_id": 0,
+    "x": 10.357550621032715,
+    "y": 4.672093868255615,
+    "embedding_index": 246,
+    "source_chunk_id": "chk_13669346cd7e1b"
+  },
+  {
+    "vector_id": "vec_000247",
+    "topic_id": 0,
+    "x": 9.82065200805664,
+    "y": 4.249521255493164,
+    "embedding_index": 247,
+    "source_chunk_id": "chk_90efef14704223"
+  },
+  {
+    "vector_id": "vec_000248",
+    "topic_id": 0,
+    "x": 9.800087928771973,
+    "y": 3.9874680042266846,
+    "embedding_index": 248,
+    "source_chunk_id": "chk_be408fcfb1a973"
+  },
+  {
+    "vector_id": "vec_000249",
+    "topic_id": 0,
+    "x": 9.79407787322998,
+    "y": 4.158376216888428,
+    "embedding_index": 249,
+    "source_chunk_id": "chk_091a787e3348e0"
+  },
+  {
+    "vector_id": "vec_000250",
+    "topic_id": 0,
+    "x": 10.041552543640137,
+    "y": 3.967236042022705,
+    "embedding_index": 250,
+    "source_chunk_id": "chk_7ca84c26e7fdb1"
+  },
+  {
+    "vector_id": "vec_000251",
+    "topic_id": 0,
+    "x": 9.628239631652832,
+    "y": 4.149241924285889,
+    "embedding_index": 251,
+    "source_chunk_id": "chk_5f5268d15343f8"
+  },
+  {
+    "vector_id": "vec_000252",
+    "topic_id": 0,
+    "x": 10.123062133789062,
+    "y": 4.607888698577881,
+    "embedding_index": 252,
+    "source_chunk_id": "chk_bb5fa25c3a5b99"
+  },
+  {
+    "vector_id": "vec_000253",
+    "topic_id": 0,
+    "x": 8.90373420715332,
+    "y": 4.32531213760376,
+    "embedding_index": 253,
+    "source_chunk_id": "chk_d8e5917fb4f061"
+  },
+  {
+    "vector_id": "vec_000254",
+    "topic_id": 0,
+    "x": 10.246724128723145,
+    "y": 3.906602621078491,
+    "embedding_index": 254,
+    "source_chunk_id": "chk_fcc664a8f28b7c"
+  },
+  {
+    "vector_id": "vec_000255",
+    "topic_id": 0,
+    "x": 10.210689544677734,
+    "y": 3.949787139892578,
+    "embedding_index": 255,
+    "source_chunk_id": "chk_e2193e1fd63162"
+  },
+  {
+    "vector_id": "vec_000256",
+    "topic_id": 0,
+    "x": 9.98961067199707,
+    "y": 3.9494712352752686,
+    "embedding_index": 256,
+    "source_chunk_id": "chk_ee3a139febc2e9"
+  },
+  {
+    "vector_id": "vec_000257",
+    "topic_id": 2,
+    "x": 13.774829864501953,
+    "y": 2.805314540863037,
+    "embedding_index": 257,
+    "source_chunk_id": "chk_d2728b69523abd"
+  },
+  {
+    "vector_id": "vec_000258",
+    "topic_id": 2,
+    "x": 13.841887474060059,
+    "y": 2.8446595668792725,
+    "embedding_index": 258,
+    "source_chunk_id": "chk_5e054a60519720"
+  },
+  {
+    "vector_id": "vec_000259",
+    "topic_id": 0,
+    "x": 11.64257526397705,
+    "y": 3.0058388710021973,
+    "embedding_index": 259,
+    "source_chunk_id": "chk_5826209ff371ac"
+  },
+  {
+    "vector_id": "vec_000260",
+    "topic_id": 0,
+    "x": 11.484781265258789,
+    "y": 2.9836502075195312,
+    "embedding_index": 260,
+    "source_chunk_id": "chk_4d52343bfea485"
+  },
+  {
+    "vector_id": "vec_000261",
+    "topic_id": 0,
+    "x": 10.802872657775879,
+    "y": 2.630901575088501,
+    "embedding_index": 261,
+    "source_chunk_id": "chk_1b642b703552f5"
+  },
+  {
+    "vector_id": "vec_000262",
+    "topic_id": 0,
+    "x": 10.847094535827637,
+    "y": 2.382103443145752,
+    "embedding_index": 262,
+    "source_chunk_id": "chk_de728503e436c1"
+  },
+  {
+    "vector_id": "vec_000263",
+    "topic_id": 0,
+    "x": 10.625936508178711,
+    "y": 2.6698408126831055,
+    "embedding_index": 263,
+    "source_chunk_id": "chk_49781cb9d94e2a"
+  },
+  {
+    "vector_id": "vec_000264",
+    "topic_id": 0,
+    "x": 10.573311805725098,
+    "y": 2.6839427947998047,
+    "embedding_index": 264,
+    "source_chunk_id": "chk_00a60f781adf17"
+  },
+  {
+    "vector_id": "vec_000265",
+    "topic_id": 2,
+    "x": 13.940247535705566,
+    "y": 2.8386728763580322,
+    "embedding_index": 265,
+    "source_chunk_id": "chk_5f4231fad1b047"
+  },
+  {
+    "vector_id": "vec_000266",
+    "topic_id": 2,
+    "x": 14.002278327941895,
+    "y": 2.8039703369140625,
+    "embedding_index": 266,
+    "source_chunk_id": "chk_e8a951fe7f0ee0"
+  },
+  {
+    "vector_id": "vec_000267",
+    "topic_id": 2,
+    "x": 14.322278022766113,
+    "y": 2.6166837215423584,
+    "embedding_index": 267,
+    "source_chunk_id": "chk_b126f0163c6de8"
+  },
+  {
+    "vector_id": "vec_000268",
+    "topic_id": 2,
+    "x": 14.411811828613281,
+    "y": 2.352121591567993,
+    "embedding_index": 268,
+    "source_chunk_id": "chk_c3423dff17539e"
+  },
+  {
+    "vector_id": "vec_000269",
+    "topic_id": 2,
+    "x": 14.462993621826172,
+    "y": 2.2619407176971436,
+    "embedding_index": 269,
+    "source_chunk_id": "chk_cf77e1f63a0a19"
+  },
+  {
+    "vector_id": "vec_000270",
+    "topic_id": 2,
+    "x": 13.761502265930176,
+    "y": 2.474459409713745,
+    "embedding_index": 270,
+    "source_chunk_id": "chk_a33795d8b5f896"
+  },
+  {
+    "vector_id": "vec_000271",
+    "topic_id": 2,
+    "x": 13.823599815368652,
+    "y": 2.461313009262085,
+    "embedding_index": 271,
+    "source_chunk_id": "chk_a87b526b42daad"
+  },
+  {
+    "vector_id": "vec_000272",
+    "topic_id": 2,
+    "x": 13.944695472717285,
+    "y": 2.582425832748413,
+    "embedding_index": 272,
+    "source_chunk_id": "chk_a71e4b9353c5a2"
+  },
+  {
+    "vector_id": "vec_000273",
+    "topic_id": 2,
+    "x": 13.933982849121094,
+    "y": 2.516512155532837,
+    "embedding_index": 273,
+    "source_chunk_id": "chk_8ef6f73198aba4"
+  },
+  {
+    "vector_id": "vec_000274",
+    "topic_id": 2,
+    "x": 13.934761047363281,
+    "y": 2.5787339210510254,
+    "embedding_index": 274,
+    "source_chunk_id": "chk_fd94f1b923f5c6"
+  },
+  {
+    "vector_id": "vec_000275",
+    "topic_id": 2,
+    "x": 14.582535743713379,
+    "y": 3.129384756088257,
+    "embedding_index": 275,
+    "source_chunk_id": "chk_6882405af1d483"
+  },
+  {
+    "vector_id": "vec_000276",
+    "topic_id": 2,
+    "x": 14.770159721374512,
+    "y": 2.938274383544922,
+    "embedding_index": 276,
+    "source_chunk_id": "chk_4ee967c365e72c"
+  },
+  {
+    "vector_id": "vec_000277",
+    "topic_id": 2,
+    "x": 14.248239517211914,
+    "y": 3.2276899814605713,
+    "embedding_index": 277,
+    "source_chunk_id": "chk_584c5b82a559af"
+  },
+  {
+    "vector_id": "vec_000278",
+    "topic_id": 2,
+    "x": 14.098641395568848,
+    "y": 2.317868947982788,
+    "embedding_index": 278,
+    "source_chunk_id": "chk_d1269b4e12d911"
+  },
+  {
+    "vector_id": "vec_000279",
+    "topic_id": 0,
+    "x": 13.342582702636719,
+    "y": 2.809030055999756,
+    "embedding_index": 279,
+    "source_chunk_id": "chk_35b048527a7fd9"
+  },
+  {
+    "vector_id": "vec_000280",
+    "topic_id": 2,
+    "x": 14.274056434631348,
+    "y": 2.628683567047119,
+    "embedding_index": 280,
+    "source_chunk_id": "chk_7ac6f2aebd83e8"
+  },
+  {
+    "vector_id": "vec_000281",
+    "topic_id": 2,
+    "x": 13.996245384216309,
+    "y": 2.3420231342315674,
+    "embedding_index": 281,
+    "source_chunk_id": "chk_477e4eb3d3a0f6"
+  },
+  {
+    "vector_id": "vec_000282",
+    "topic_id": 2,
+    "x": 13.891376495361328,
+    "y": 2.2903428077697754,
+    "embedding_index": 282,
+    "source_chunk_id": "chk_c83d6a3f21f6a9"
+  },
+  {
+    "vector_id": "vec_000283",
+    "topic_id": 2,
+    "x": 13.713994026184082,
+    "y": 2.461941957473755,
+    "embedding_index": 283,
+    "source_chunk_id": "chk_17a9e38af118dd"
+  },
+  {
+    "vector_id": "vec_000284",
+    "topic_id": 2,
+    "x": 13.82077693939209,
+    "y": 2.4190268516540527,
+    "embedding_index": 284,
+    "source_chunk_id": "chk_abdaffee539044"
+  },
+  {
+    "vector_id": "vec_000285",
+    "topic_id": 2,
+    "x": 13.834930419921875,
+    "y": 2.3442094326019287,
+    "embedding_index": 285,
+    "source_chunk_id": "chk_7f1283f1eee5e4"
+  },
+  {
+    "vector_id": "vec_000286",
+    "topic_id": 2,
+    "x": 14.257013320922852,
+    "y": 2.5125317573547363,
+    "embedding_index": 286,
+    "source_chunk_id": "chk_265577ac495ff3"
+  },
+  {
+    "vector_id": "vec_000287",
+    "topic_id": 2,
+    "x": 14.379570960998535,
+    "y": 2.1569643020629883,
+    "embedding_index": 287,
+    "source_chunk_id": "chk_788c33d3b44f8c"
+  },
+  {
+    "vector_id": "vec_000288",
+    "topic_id": 2,
+    "x": 14.885629653930664,
+    "y": 2.6437482833862305,
+    "embedding_index": 288,
+    "source_chunk_id": "chk_152d93d7878628"
+  },
+  {
+    "vector_id": "vec_000289",
+    "topic_id": 2,
+    "x": 14.934340476989746,
+    "y": 2.7136995792388916,
+    "embedding_index": 289,
+    "source_chunk_id": "chk_2c5190a77b5bbf"
+  },
+  {
+    "vector_id": "vec_000290",
+    "topic_id": 2,
+    "x": 14.751124382019043,
+    "y": 2.4570884704589844,
+    "embedding_index": 290,
+    "source_chunk_id": "chk_4ce9db324c8500"
+  },
+  {
+    "vector_id": "vec_000291",
+    "topic_id": 2,
+    "x": 14.858724594116211,
+    "y": 2.5918188095092773,
+    "embedding_index": 291,
+    "source_chunk_id": "chk_7795187e057e89"
+  },
+  {
+    "vector_id": "vec_000292",
+    "topic_id": 2,
+    "x": 14.9091215133667,
+    "y": 2.6156599521636963,
+    "embedding_index": 292,
+    "source_chunk_id": "chk_03297764644810"
+  },
+  {
+    "vector_id": "vec_000293",
+    "topic_id": 2,
+    "x": 14.83240795135498,
+    "y": 2.6114296913146973,
+    "embedding_index": 293,
+    "source_chunk_id": "chk_f5991984cabb0f"
+  },
+  {
+    "vector_id": "vec_000294",
+    "topic_id": 2,
+    "x": 14.595934867858887,
+    "y": 2.5094704627990723,
+    "embedding_index": 294,
+    "source_chunk_id": "chk_87a730c5d03d60"
+  },
+  {
+    "vector_id": "vec_000295",
+    "topic_id": 2,
+    "x": 14.50856876373291,
+    "y": 2.760976552963257,
+    "embedding_index": 295,
+    "source_chunk_id": "chk_1cbf246c031b4b"
+  },
+  {
+    "vector_id": "vec_000296",
+    "topic_id": 2,
+    "x": 14.823216438293457,
+    "y": 2.82472825050354,
+    "embedding_index": 296,
+    "source_chunk_id": "chk_bbb9ae6b967ef0"
+  },
+  {
+    "vector_id": "vec_000297",
+    "topic_id": 2,
+    "x": 14.672226905822754,
+    "y": 2.529688835144043,
+    "embedding_index": 297,
+    "source_chunk_id": "chk_5e650117c1fa10"
+  },
+  {
+    "vector_id": "vec_000298",
+    "topic_id": 2,
+    "x": 14.835740089416504,
+    "y": 2.7724671363830566,
+    "embedding_index": 298,
+    "source_chunk_id": "chk_fde23724f8e88b"
+  },
+  {
+    "vector_id": "vec_000299",
+    "topic_id": 2,
+    "x": 15.188145637512207,
+    "y": 2.615267515182495,
+    "embedding_index": 299,
+    "source_chunk_id": "chk_dce1cba98eb63e"
+  },
+  {
+    "vector_id": "vec_000300",
+    "topic_id": 2,
+    "x": 15.230658531188965,
+    "y": 2.548842430114746,
+    "embedding_index": 300,
+    "source_chunk_id": "chk_fbbd26c608050e"
+  },
+  {
+    "vector_id": "vec_000301",
+    "topic_id": 2,
+    "x": 15.176178932189941,
+    "y": 2.5652835369110107,
+    "embedding_index": 301,
+    "source_chunk_id": "chk_3a3db477eb3e0b"
+  },
+  {
+    "vector_id": "vec_000302",
+    "topic_id": 2,
+    "x": 14.238821029663086,
+    "y": 3.005446672439575,
+    "embedding_index": 302,
+    "source_chunk_id": "chk_86ab29736983d3"
+  },
+  {
+    "vector_id": "vec_000303",
+    "topic_id": 2,
+    "x": 15.179591178894043,
+    "y": 2.4870898723602295,
+    "embedding_index": 303,
+    "source_chunk_id": "chk_bf33601884cc53"
+  },
+  {
+    "vector_id": "vec_000304",
+    "topic_id": 2,
+    "x": 15.225553512573242,
+    "y": 2.4197750091552734,
+    "embedding_index": 304,
+    "source_chunk_id": "chk_c6ea90f0d5bc9f"
+  },
+  {
+    "vector_id": "vec_000305",
+    "topic_id": 2,
+    "x": 15.075400352478027,
+    "y": 2.775134563446045,
+    "embedding_index": 305,
+    "source_chunk_id": "chk_db796ba26346f7"
+  },
+  {
+    "vector_id": "vec_000306",
+    "topic_id": 2,
+    "x": 15.234622955322266,
+    "y": 2.8527755737304688,
+    "embedding_index": 306,
+    "source_chunk_id": "chk_fb5edf1967d2bb"
+  },
+  {
+    "vector_id": "vec_000307",
+    "topic_id": 2,
+    "x": 14.560232162475586,
+    "y": 2.920438289642334,
+    "embedding_index": 307,
+    "source_chunk_id": "chk_17e979ba216c3c"
+  },
+  {
+    "vector_id": "vec_000308",
+    "topic_id": 2,
+    "x": 14.107007026672363,
+    "y": 2.4162168502807617,
+    "embedding_index": 308,
+    "source_chunk_id": "chk_472eae48c9326f"
+  },
+  {
+    "vector_id": "vec_000309",
+    "topic_id": 2,
+    "x": 14.45097827911377,
+    "y": 2.831660509109497,
+    "embedding_index": 309,
+    "source_chunk_id": "chk_65a24ca5f526e9"
+  },
+  {
+    "vector_id": "vec_000310",
+    "topic_id": 2,
+    "x": 14.600272178649902,
+    "y": 2.9310219287872314,
+    "embedding_index": 310,
+    "source_chunk_id": "chk_64dd1e15f14ff4"
+  },
+  {
+    "vector_id": "vec_000311",
+    "topic_id": 2,
+    "x": 14.812689781188965,
+    "y": 2.9818618297576904,
+    "embedding_index": 311,
+    "source_chunk_id": "chk_842d629a35b456"
+  },
+  {
+    "vector_id": "vec_000312",
+    "topic_id": 2,
+    "x": 14.732346534729004,
+    "y": 2.897531032562256,
+    "embedding_index": 312,
+    "source_chunk_id": "chk_157e0421d5bf12"
+  },
+  {
+    "vector_id": "vec_000313",
+    "topic_id": 2,
+    "x": 13.986133575439453,
+    "y": 2.281937599182129,
+    "embedding_index": 313,
+    "source_chunk_id": "chk_bf311b5bf11942"
+  },
+  {
+    "vector_id": "vec_000314",
+    "topic_id": 2,
+    "x": 14.057816505432129,
+    "y": 2.2917237281799316,
+    "embedding_index": 314,
+    "source_chunk_id": "chk_1f436418893590"
+  },
+  {
+    "vector_id": "vec_000315",
+    "topic_id": 2,
+    "x": 14.103594779968262,
+    "y": 2.279644250869751,
+    "embedding_index": 315,
+    "source_chunk_id": "chk_534f2008c4f3f6"
+  },
+  {
+    "vector_id": "vec_000316",
+    "topic_id": 2,
+    "x": 14.415369987487793,
+    "y": 2.5189056396484375,
+    "embedding_index": 316,
+    "source_chunk_id": "chk_c7d54eefa083c1"
+  },
+  {
+    "vector_id": "vec_000317",
+    "topic_id": 2,
+    "x": 14.608879089355469,
+    "y": 2.4003071784973145,
+    "embedding_index": 317,
+    "source_chunk_id": "chk_f8df5796cd7e61"
+  },
+  {
+    "vector_id": "vec_000318",
+    "topic_id": 2,
+    "x": 14.2698335647583,
+    "y": 2.091543197631836,
+    "embedding_index": 318,
+    "source_chunk_id": "chk_78ba6237b1bacd"
+  },
+  {
+    "vector_id": "vec_000319",
+    "topic_id": 2,
+    "x": 13.7553071975708,
+    "y": 2.117061138153076,
+    "embedding_index": 319,
+    "source_chunk_id": "chk_995dd1ded9db43"
+  },
+  {
+    "vector_id": "vec_000320",
+    "topic_id": 2,
+    "x": 13.949774742126465,
+    "y": 2.2618720531463623,
+    "embedding_index": 320,
+    "source_chunk_id": "chk_10345e466d50df"
+  },
+  {
+    "vector_id": "vec_000321",
+    "topic_id": 2,
+    "x": 14.945977210998535,
+    "y": 2.8132944107055664,
+    "embedding_index": 321,
+    "source_chunk_id": "chk_52403c0400fd10"
+  },
+  {
+    "vector_id": "vec_000322",
+    "topic_id": 2,
+    "x": 14.56922435760498,
+    "y": 2.4734151363372803,
+    "embedding_index": 322,
+    "source_chunk_id": "chk_8c81145097f786"
+  },
+  {
+    "vector_id": "vec_000323",
+    "topic_id": 2,
+    "x": 14.713384628295898,
+    "y": 2.436046600341797,
+    "embedding_index": 323,
+    "source_chunk_id": "chk_f4ba26e08ace37"
+  },
+  {
+    "vector_id": "vec_000324",
+    "topic_id": 2,
+    "x": 14.836138725280762,
+    "y": 2.3908591270446777,
+    "embedding_index": 324,
+    "source_chunk_id": "chk_fe69b80c9d350b"
+  },
+  {
+    "vector_id": "vec_000325",
+    "topic_id": 2,
+    "x": 14.594572067260742,
+    "y": 2.1571524143218994,
+    "embedding_index": 325,
+    "source_chunk_id": "chk_e9ae7003dc0828"
+  },
+  {
+    "vector_id": "vec_000326",
+    "topic_id": 2,
+    "x": 14.909049034118652,
+    "y": 2.7740085124969482,
+    "embedding_index": 326,
+    "source_chunk_id": "chk_e94d51e2b44f48"
+  },
+  {
+    "vector_id": "vec_000327",
+    "topic_id": 2,
+    "x": 14.82337760925293,
+    "y": 2.342904567718506,
+    "embedding_index": 327,
+    "source_chunk_id": "chk_aa17f3b245229a"
+  },
+  {
+    "vector_id": "vec_000328",
+    "topic_id": 2,
+    "x": 14.802916526794434,
+    "y": 2.3291428089141846,
+    "embedding_index": 328,
+    "source_chunk_id": "chk_6639c6903b6e65"
+  },
+  {
+    "vector_id": "vec_000329",
+    "topic_id": 2,
+    "x": 14.815271377563477,
+    "y": 2.327030897140503,
+    "embedding_index": 329,
+    "source_chunk_id": "chk_03e3ea3b1c1923"
+  },
+  {
+    "vector_id": "vec_000330",
+    "topic_id": 2,
+    "x": 14.857593536376953,
+    "y": 2.39681339263916,
+    "embedding_index": 330,
+    "source_chunk_id": "chk_0d50aa90fcabfa"
+  },
+  {
+    "vector_id": "vec_000331",
+    "topic_id": 2,
+    "x": 15.273937225341797,
+    "y": 2.945675849914551,
+    "embedding_index": 331,
+    "source_chunk_id": "chk_ba0b93de476422"
+  },
+  {
+    "vector_id": "vec_000332",
+    "topic_id": 2,
+    "x": 15.01327896118164,
+    "y": 2.9796700477600098,
+    "embedding_index": 332,
+    "source_chunk_id": "chk_2b379bc61ba412"
+  },
+  {
+    "vector_id": "vec_000333",
+    "topic_id": 2,
+    "x": 15.162660598754883,
+    "y": 2.9770658016204834,
+    "embedding_index": 333,
+    "source_chunk_id": "chk_2a54b14a374f6c"
+  },
+  {
+    "vector_id": "vec_000334",
+    "topic_id": 2,
+    "x": 15.218292236328125,
+    "y": 2.8101963996887207,
+    "embedding_index": 334,
+    "source_chunk_id": "chk_47a9bce4c973e8"
+  },
+  {
+    "vector_id": "vec_000335",
+    "topic_id": 2,
+    "x": 14.479859352111816,
+    "y": 2.6693222522735596,
+    "embedding_index": 335,
+    "source_chunk_id": "chk_789eb06b1aa7d9"
+  },
+  {
+    "vector_id": "vec_000336",
+    "topic_id": 2,
+    "x": 14.886765480041504,
+    "y": 2.8017261028289795,
+    "embedding_index": 336,
+    "source_chunk_id": "chk_d596fe52b0b21b"
+  },
+  {
+    "vector_id": "vec_000337",
+    "topic_id": 2,
+    "x": 14.508223533630371,
+    "y": 2.8616089820861816,
+    "embedding_index": 337,
+    "source_chunk_id": "chk_4780cea7b606b2"
+  },
+  {
+    "vector_id": "vec_000338",
+    "topic_id": 0,
+    "x": 12.308252334594727,
+    "y": 3.5874104499816895,
+    "embedding_index": 338,
+    "source_chunk_id": "chk_51e55219802aba"
+  },
+  {
+    "vector_id": "vec_000339",
+    "topic_id": 2,
+    "x": 14.766170501708984,
+    "y": 2.446808099746704,
+    "embedding_index": 339,
+    "source_chunk_id": "chk_e4d1888600f4a6"
+  },
+  {
+    "vector_id": "vec_000340",
+    "topic_id": 2,
+    "x": 15.218474388122559,
+    "y": 2.4007773399353027,
+    "embedding_index": 340,
+    "source_chunk_id": "chk_f4b0ccfc5fcf63"
+  },
+  {
+    "vector_id": "vec_000341",
+    "topic_id": 2,
+    "x": 14.275458335876465,
+    "y": 2.001417875289917,
+    "embedding_index": 341,
+    "source_chunk_id": "chk_8fa3b37983e00c"
+  },
+  {
+    "vector_id": "vec_000342",
+    "topic_id": 2,
+    "x": 15.227511405944824,
+    "y": 2.7931528091430664,
+    "embedding_index": 342,
+    "source_chunk_id": "chk_effe601d4f9a20"
+  },
+  {
+    "vector_id": "vec_000343",
+    "topic_id": 2,
+    "x": 15.36158275604248,
+    "y": 2.965614080429077,
+    "embedding_index": 343,
+    "source_chunk_id": "chk_2a4d6504056e58"
+  },
+  {
+    "vector_id": "vec_000344",
+    "topic_id": 2,
+    "x": 15.45241641998291,
+    "y": 3.0906264781951904,
+    "embedding_index": 344,
+    "source_chunk_id": "chk_96cb7af897bda5"
+  },
+  {
+    "vector_id": "vec_000345",
+    "topic_id": 2,
+    "x": 15.523307800292969,
+    "y": 3.2207391262054443,
+    "embedding_index": 345,
+    "source_chunk_id": "chk_d03412bed66bc1"
+  },
+  {
+    "vector_id": "vec_000346",
+    "topic_id": 2,
+    "x": 15.39306354522705,
+    "y": 2.9801523685455322,
+    "embedding_index": 346,
+    "source_chunk_id": "chk_3d7b1aab7510ae"
+  },
+  {
+    "vector_id": "vec_000347",
+    "topic_id": 2,
+    "x": 15.539750099182129,
+    "y": 3.2340424060821533,
+    "embedding_index": 347,
+    "source_chunk_id": "chk_bb403414dd38b3"
+  },
+  {
+    "vector_id": "vec_000348",
+    "topic_id": 1,
+    "x": 7.119315147399902,
+    "y": 7.568039417266846,
+    "embedding_index": 348,
+    "source_chunk_id": "chk_561a45ba5dd02e"
+  },
+  {
+    "vector_id": "vec_000349",
+    "topic_id": 1,
+    "x": 7.091311931610107,
+    "y": 7.582139492034912,
+    "embedding_index": 349,
+    "source_chunk_id": "chk_95a042026ffcc2"
+  },
+  {
+    "vector_id": "vec_000350",
+    "topic_id": 0,
+    "x": 10.01906967163086,
+    "y": 2.4408984184265137,
+    "embedding_index": 350,
+    "source_chunk_id": "chk_125e4e48c7b994"
+  },
+  {
+    "vector_id": "vec_000351",
+    "topic_id": 1,
+    "x": 8.678831100463867,
+    "y": 7.521295547485352,
+    "embedding_index": 351,
+    "source_chunk_id": "chk_17b9b6d159883b"
+  },
+  {
+    "vector_id": "vec_000352",
+    "topic_id": 1,
+    "x": 7.199466228485107,
+    "y": 7.539490222930908,
+    "embedding_index": 352,
+    "source_chunk_id": "chk_19ed3867b63d06"
+  },
+  {
+    "vector_id": "vec_000353",
+    "topic_id": 1,
+    "x": 7.4147210121154785,
+    "y": 6.973440170288086,
+    "embedding_index": 353,
+    "source_chunk_id": "chk_c064a89afe82d9"
+  },
+  {
+    "vector_id": "vec_000354",
+    "topic_id": 0,
+    "x": 9.242087364196777,
+    "y": 3.433331251144409,
+    "embedding_index": 354,
+    "source_chunk_id": "chk_720591aa5d4610"
+  },
+  {
+    "vector_id": "vec_000355",
+    "topic_id": 1,
+    "x": 8.256142616271973,
+    "y": 7.788078784942627,
+    "embedding_index": 355,
+    "source_chunk_id": "chk_cd256b2cd06026"
+  },
+  {
+    "vector_id": "vec_000356",
+    "topic_id": 0,
+    "x": 13.285873413085938,
+    "y": 2.262122869491577,
+    "embedding_index": 356,
+    "source_chunk_id": "chk_fa2b11b9316465"
+  },
+  {
+    "vector_id": "vec_000357",
+    "topic_id": 1,
+    "x": 7.385688304901123,
+    "y": 7.129218101501465,
+    "embedding_index": 357,
+    "source_chunk_id": "chk_9267424913bf41"
+  },
+  {
+    "vector_id": "vec_000358",
+    "topic_id": 1,
+    "x": 8.96919059753418,
+    "y": 8.30685806274414,
+    "embedding_index": 358,
+    "source_chunk_id": "chk_c2749750b80a56"
+  },
+  {
+    "vector_id": "vec_000359",
+    "topic_id": 1,
+    "x": 8.256612777709961,
+    "y": 8.147189140319824,
+    "embedding_index": 359,
+    "source_chunk_id": "chk_b8d10970aadf35"
+  },
+  {
+    "vector_id": "vec_000360",
+    "topic_id": 1,
+    "x": 7.972177982330322,
+    "y": 7.8124470710754395,
+    "embedding_index": 360,
+    "source_chunk_id": "chk_d4aa41a98c511a"
+  },
+  {
+    "vector_id": "vec_000361",
+    "topic_id": 1,
+    "x": 7.140113353729248,
+    "y": 7.379715919494629,
+    "embedding_index": 361,
+    "source_chunk_id": "chk_d26ff0e1c26c09"
+  },
+  {
+    "vector_id": "vec_000362",
+    "topic_id": 1,
+    "x": 7.361903667449951,
+    "y": 7.023281574249268,
+    "embedding_index": 362,
+    "source_chunk_id": "chk_59fe77adcbaa3c"
+  },
+  {
+    "vector_id": "vec_000363",
+    "topic_id": 1,
+    "x": 8.042741775512695,
+    "y": 7.79979944229126,
+    "embedding_index": 363,
+    "source_chunk_id": "chk_6dd8d4b1f02112"
+  },
+  {
+    "vector_id": "vec_000364",
+    "topic_id": 1,
+    "x": 8.109124183654785,
+    "y": 7.935460090637207,
+    "embedding_index": 364,
+    "source_chunk_id": "chk_9569c0b1f62d17"
+  },
+  {
+    "vector_id": "vec_000365",
+    "topic_id": 1,
+    "x": 7.1503777503967285,
+    "y": 7.0975775718688965,
+    "embedding_index": 365,
+    "source_chunk_id": "chk_1d06358f1931d1"
+  },
+  {
+    "vector_id": "vec_000366",
+    "topic_id": 1,
+    "x": 7.104448318481445,
+    "y": 7.004794597625732,
+    "embedding_index": 366,
+    "source_chunk_id": "chk_1ee7aa54cb1144"
+  },
+  {
+    "vector_id": "vec_000367",
+    "topic_id": 1,
+    "x": 7.023489475250244,
+    "y": 7.055642604827881,
+    "embedding_index": 367,
+    "source_chunk_id": "chk_3de3f9e96e0011"
+  },
+  {
+    "vector_id": "vec_000368",
+    "topic_id": 1,
+    "x": 7.016181468963623,
+    "y": 7.069904804229736,
+    "embedding_index": 368,
+    "source_chunk_id": "chk_392988ac93e32b"
+  },
+  {
+    "vector_id": "vec_000369",
+    "topic_id": 1,
+    "x": 7.05007266998291,
+    "y": 7.079412460327148,
+    "embedding_index": 369,
+    "source_chunk_id": "chk_df77799a8c9626"
+  },
+  {
+    "vector_id": "vec_000370",
+    "topic_id": 1,
+    "x": 6.831960201263428,
+    "y": 7.235427379608154,
+    "embedding_index": 370,
+    "source_chunk_id": "chk_3a48bb5d5394c9"
+  },
+  {
+    "vector_id": "vec_000371",
+    "topic_id": 1,
+    "x": 6.988553047180176,
+    "y": 7.1482038497924805,
+    "embedding_index": 371,
+    "source_chunk_id": "chk_ee884663c31ceb"
+  },
+  {
+    "vector_id": "vec_000372",
+    "topic_id": 1,
+    "x": 7.156161308288574,
+    "y": 7.13627815246582,
+    "embedding_index": 372,
+    "source_chunk_id": "chk_43a87a1946de3b"
+  },
+  {
+    "vector_id": "vec_000373",
+    "topic_id": 1,
+    "x": 8.500849723815918,
+    "y": 7.941275596618652,
+    "embedding_index": 373,
+    "source_chunk_id": "chk_299cd7c2bce0e6"
+  },
+  {
+    "vector_id": "vec_000374",
+    "topic_id": 1,
+    "x": 8.71751594543457,
+    "y": 8.55528736114502,
+    "embedding_index": 374,
+    "source_chunk_id": "chk_2fddff49321be9"
+  },
+  {
+    "vector_id": "vec_000375",
+    "topic_id": 1,
+    "x": 8.549145698547363,
+    "y": 8.660649299621582,
+    "embedding_index": 375,
+    "source_chunk_id": "chk_080b7e44a08b37"
+  },
+  {
+    "vector_id": "vec_000376",
+    "topic_id": 1,
+    "x": 9.024459838867188,
+    "y": 8.545672416687012,
+    "embedding_index": 376,
+    "source_chunk_id": "chk_52a24e2700766f"
+  },
+  {
+    "vector_id": "vec_000377",
+    "topic_id": 1,
+    "x": 8.998893737792969,
+    "y": 8.457280158996582,
+    "embedding_index": 377,
+    "source_chunk_id": "chk_5d372e954549d2"
+  },
+  {
+    "vector_id": "vec_000378",
+    "topic_id": 1,
+    "x": 8.122788429260254,
+    "y": 9.029172897338867,
+    "embedding_index": 378,
+    "source_chunk_id": "chk_3598cf759900b3"
+  },
+  {
+    "vector_id": "vec_000379",
+    "topic_id": 1,
+    "x": 8.250598907470703,
+    "y": 8.546855926513672,
+    "embedding_index": 379,
+    "source_chunk_id": "chk_c2b8e31597e0f3"
+  },
+  {
+    "vector_id": "vec_000380",
+    "topic_id": 1,
+    "x": 8.3092679977417,
+    "y": 8.932648658752441,
+    "embedding_index": 380,
+    "source_chunk_id": "chk_0af4d1aec4872e"
+  },
+  {
+    "vector_id": "vec_000381",
+    "topic_id": 1,
+    "x": 8.178175926208496,
+    "y": 9.014727592468262,
+    "embedding_index": 381,
+    "source_chunk_id": "chk_e3b74313fbd5ea"
+  },
+  {
+    "vector_id": "vec_000382",
+    "topic_id": 1,
+    "x": 8.143890380859375,
+    "y": 8.536294937133789,
+    "embedding_index": 382,
+    "source_chunk_id": "chk_3612aa2eb4c17b"
+  },
+  {
+    "vector_id": "vec_000383",
+    "topic_id": 1,
+    "x": 8.767481803894043,
+    "y": 8.863943099975586,
+    "embedding_index": 383,
+    "source_chunk_id": "chk_a17e7855655cd4"
+  },
+  {
+    "vector_id": "vec_000384",
+    "topic_id": 1,
+    "x": 8.801558494567871,
+    "y": 8.81443977355957,
+    "embedding_index": 384,
+    "source_chunk_id": "chk_e29f23279bafac"
+  },
+  {
+    "vector_id": "vec_000385",
+    "topic_id": 1,
+    "x": 8.382699012756348,
+    "y": 9.016112327575684,
+    "embedding_index": 385,
+    "source_chunk_id": "chk_bb8b71e49db2a7"
+  },
+  {
+    "vector_id": "vec_000386",
+    "topic_id": 1,
+    "x": 8.364957809448242,
+    "y": 9.035264015197754,
+    "embedding_index": 386,
+    "source_chunk_id": "chk_ae8f2cd12705a8"
+  },
+  {
+    "vector_id": "vec_000387",
+    "topic_id": 0,
+    "x": 9.209829330444336,
+    "y": 3.3101062774658203,
+    "embedding_index": 387,
+    "source_chunk_id": "chk_766d838a5ca50d"
+  },
+  {
+    "vector_id": "vec_000388",
+    "topic_id": 1,
+    "x": 8.502938270568848,
+    "y": 8.816058158874512,
+    "embedding_index": 388,
+    "source_chunk_id": "chk_19bd59d8e15d51"
+  },
+  {
+    "vector_id": "vec_000389",
+    "topic_id": 1,
+    "x": 8.382192611694336,
+    "y": 9.14716625213623,
+    "embedding_index": 389,
+    "source_chunk_id": "chk_723bc1fac963bd"
+  },
+  {
+    "vector_id": "vec_000390",
+    "topic_id": 1,
+    "x": 8.373805046081543,
+    "y": 9.064949989318848,
+    "embedding_index": 390,
+    "source_chunk_id": "chk_7b459181edb302"
+  },
+  {
+    "vector_id": "vec_000391",
+    "topic_id": 1,
+    "x": 8.356290817260742,
+    "y": 9.132455825805664,
+    "embedding_index": 391,
+    "source_chunk_id": "chk_8c7af5c8122262"
+  },
+  {
+    "vector_id": "vec_000392",
+    "topic_id": 1,
+    "x": 8.234118461608887,
+    "y": 8.813627243041992,
+    "embedding_index": 392,
+    "source_chunk_id": "chk_ee2f4b1834c8e1"
+  },
+  {
+    "vector_id": "vec_000393",
+    "topic_id": 1,
+    "x": 8.239728927612305,
+    "y": 8.846449851989746,
+    "embedding_index": 393,
+    "source_chunk_id": "chk_b2c7019947afd3"
+  },
+  {
+    "vector_id": "vec_000394",
+    "topic_id": 1,
+    "x": 8.730843544006348,
+    "y": 8.754151344299316,
+    "embedding_index": 394,
+    "source_chunk_id": "chk_996eee3a32f0be"
+  },
+  {
+    "vector_id": "vec_000395",
+    "topic_id": 1,
+    "x": 8.387273788452148,
+    "y": 8.77924633026123,
+    "embedding_index": 395,
+    "source_chunk_id": "chk_99105fcc4e0875"
+  },
+  {
+    "vector_id": "vec_000396",
+    "topic_id": 1,
+    "x": 8.363506317138672,
+    "y": 8.318824768066406,
+    "embedding_index": 396,
+    "source_chunk_id": "chk_1589230e613633"
+  },
+  {
+    "vector_id": "vec_000397",
+    "topic_id": 1,
+    "x": 8.319397926330566,
+    "y": 8.74763011932373,
+    "embedding_index": 397,
+    "source_chunk_id": "chk_57c0660301f539"
+  },
+  {
+    "vector_id": "vec_000398",
+    "topic_id": 1,
+    "x": 9.052608489990234,
+    "y": 8.26270580291748,
+    "embedding_index": 398,
+    "source_chunk_id": "chk_2d328e18209ad5"
+  },
+  {
+    "vector_id": "vec_000399",
+    "topic_id": 1,
+    "x": 9.07579231262207,
+    "y": 8.486205101013184,
+    "embedding_index": 399,
+    "source_chunk_id": "chk_e438beb535d903"
+  },
+  {
+    "vector_id": "vec_000400",
+    "topic_id": 1,
+    "x": 9.143669128417969,
+    "y": 8.54568099975586,
+    "embedding_index": 400,
+    "source_chunk_id": "chk_19ff8e12257495"
+  },
+  {
+    "vector_id": "vec_000401",
+    "topic_id": 1,
+    "x": 8.655794143676758,
+    "y": 8.208536148071289,
+    "embedding_index": 401,
+    "source_chunk_id": "chk_63fec4b0f335d9"
+  },
+  {
+    "vector_id": "vec_000402",
+    "topic_id": 1,
+    "x": 8.96045970916748,
+    "y": 8.293233871459961,
+    "embedding_index": 402,
+    "source_chunk_id": "chk_328764e97e07ef"
+  },
+  {
+    "vector_id": "vec_000403",
+    "topic_id": 0,
+    "x": 10.780830383300781,
+    "y": 6.347259044647217,
+    "embedding_index": 403,
+    "source_chunk_id": "chk_d043424542459f"
+  },
+  {
+    "vector_id": "vec_000404",
+    "topic_id": 1,
+    "x": 9.186637878417969,
+    "y": 8.550328254699707,
+    "embedding_index": 404,
+    "source_chunk_id": "chk_be3ebdf299470c"
+  },
+  {
+    "vector_id": "vec_000405",
+    "topic_id": 1,
+    "x": 9.178573608398438,
+    "y": 8.606280326843262,
+    "embedding_index": 405,
+    "source_chunk_id": "chk_6cfe9427ecc8fb"
+  },
+  {
+    "vector_id": "vec_000406",
+    "topic_id": 1,
+    "x": 9.245896339416504,
+    "y": 8.576578140258789,
+    "embedding_index": 406,
+    "source_chunk_id": "chk_c3d01dfe75d126"
+  },
+  {
+    "vector_id": "vec_000407",
+    "topic_id": 1,
+    "x": 8.707904815673828,
+    "y": 8.336074829101562,
+    "embedding_index": 407,
+    "source_chunk_id": "chk_bb75f8d355ef3d"
+  },
+  {
+    "vector_id": "vec_000408",
+    "topic_id": 1,
+    "x": 8.451783180236816,
+    "y": 8.411341667175293,
+    "embedding_index": 408,
+    "source_chunk_id": "chk_f8f54b16ba0ece"
+  },
+  {
+    "vector_id": "vec_000409",
+    "topic_id": 1,
+    "x": 8.693814277648926,
+    "y": 8.377518653869629,
+    "embedding_index": 409,
+    "source_chunk_id": "chk_948e6a3832e656"
+  },
+  {
+    "vector_id": "vec_000410",
+    "topic_id": 1,
+    "x": 8.658215522766113,
+    "y": 8.357454299926758,
+    "embedding_index": 410,
+    "source_chunk_id": "chk_547cd3069a6d17"
+  },
+  {
+    "vector_id": "vec_000411",
+    "topic_id": 1,
+    "x": 9.076004981994629,
+    "y": 8.389087677001953,
+    "embedding_index": 411,
+    "source_chunk_id": "chk_9f7da2728410ad"
+  },
+  {
+    "vector_id": "vec_000412",
+    "topic_id": 1,
+    "x": 7.839884281158447,
+    "y": 8.324002265930176,
+    "embedding_index": 412,
+    "source_chunk_id": "chk_e1ed8d34df4849"
+  },
+  {
+    "vector_id": "vec_000413",
+    "topic_id": 1,
+    "x": 9.201627731323242,
+    "y": 8.522212982177734,
+    "embedding_index": 413,
+    "source_chunk_id": "chk_2e42a5cdd573e2"
+  },
+  {
+    "vector_id": "vec_000414",
+    "topic_id": 1,
+    "x": 7.976977348327637,
+    "y": 8.317042350769043,
+    "embedding_index": 414,
+    "source_chunk_id": "chk_ac56f0a31b6a04"
+  },
+  {
+    "vector_id": "vec_000415",
+    "topic_id": 1,
+    "x": 9.180253028869629,
+    "y": 7.304802894592285,
+    "embedding_index": 415,
+    "source_chunk_id": "chk_27b255b840e61c"
+  },
+  {
+    "vector_id": "vec_000416",
+    "topic_id": 1,
+    "x": 8.41165542602539,
+    "y": 7.928267002105713,
+    "embedding_index": 416,
+    "source_chunk_id": "chk_cf9f8507acf3cb"
+  },
+  {
+    "vector_id": "vec_000417",
+    "topic_id": 1,
+    "x": 9.259782791137695,
+    "y": 7.321750640869141,
+    "embedding_index": 417,
+    "source_chunk_id": "chk_cb7dd71ff6d4c8"
+  },
+  {
+    "vector_id": "vec_000418",
+    "topic_id": 0,
+    "x": 10.609764099121094,
+    "y": 6.548252105712891,
+    "embedding_index": 418,
+    "source_chunk_id": "chk_674bc9233a109e"
+  },
+  {
+    "vector_id": "vec_000419",
+    "topic_id": 1,
+    "x": 9.21379566192627,
+    "y": 7.289407730102539,
+    "embedding_index": 419,
+    "source_chunk_id": "chk_fa078718dd17cd"
+  },
+  {
+    "vector_id": "vec_000420",
+    "topic_id": 1,
+    "x": 9.072049140930176,
+    "y": 7.761077880859375,
+    "embedding_index": 420,
+    "source_chunk_id": "chk_4546584fe81344"
+  },
+  {
+    "vector_id": "vec_000421",
+    "topic_id": 1,
+    "x": 8.255816459655762,
+    "y": 7.933978080749512,
+    "embedding_index": 421,
+    "source_chunk_id": "chk_a304d0fc345c69"
+  },
+  {
+    "vector_id": "vec_000422",
+    "topic_id": 1,
+    "x": 7.986734867095947,
+    "y": 7.906728267669678,
+    "embedding_index": 422,
+    "source_chunk_id": "chk_aeab1641fac946"
+  },
+  {
+    "vector_id": "vec_000423",
+    "topic_id": 1,
+    "x": 8.203475952148438,
+    "y": 8.0328369140625,
+    "embedding_index": 423,
+    "source_chunk_id": "chk_89b86b0dd457df"
+  },
+  {
+    "vector_id": "vec_000424",
+    "topic_id": 1,
+    "x": 8.105057716369629,
+    "y": 8.094549179077148,
+    "embedding_index": 424,
+    "source_chunk_id": "chk_dd0d10d41dd509"
+  },
+  {
+    "vector_id": "vec_000425",
+    "topic_id": 1,
+    "x": 8.146709442138672,
+    "y": 7.761378765106201,
+    "embedding_index": 425,
+    "source_chunk_id": "chk_6b89ce2d13b5ab"
+  },
+  {
+    "vector_id": "vec_000426",
+    "topic_id": 1,
+    "x": 7.9225358963012695,
+    "y": 7.704729080200195,
+    "embedding_index": 426,
+    "source_chunk_id": "chk_fcd4299d26b709"
+  },
+  {
+    "vector_id": "vec_000427",
+    "topic_id": 1,
+    "x": 8.079774856567383,
+    "y": 8.065797805786133,
+    "embedding_index": 427,
+    "source_chunk_id": "chk_5dcbeaa8051209"
+  },
+  {
+    "vector_id": "vec_000428",
+    "topic_id": 1,
+    "x": 8.168983459472656,
+    "y": 8.470196723937988,
+    "embedding_index": 428,
+    "source_chunk_id": "chk_da04e613bdf419"
+  },
+  {
+    "vector_id": "vec_000429",
+    "topic_id": 1,
+    "x": 8.195697784423828,
+    "y": 8.464739799499512,
+    "embedding_index": 429,
+    "source_chunk_id": "chk_fa3c91837a4843"
+  },
+  {
+    "vector_id": "vec_000430",
+    "topic_id": 1,
+    "x": 8.90594482421875,
+    "y": 8.636802673339844,
+    "embedding_index": 430,
+    "source_chunk_id": "chk_11e7b07cd7438b"
+  },
+  {
+    "vector_id": "vec_000431",
+    "topic_id": 1,
+    "x": 8.809148788452148,
+    "y": 8.787504196166992,
+    "embedding_index": 431,
+    "source_chunk_id": "chk_600d753ca2a8fd"
+  },
+  {
+    "vector_id": "vec_000432",
+    "topic_id": 1,
+    "x": 8.381550788879395,
+    "y": 9.12546157836914,
+    "embedding_index": 432,
+    "source_chunk_id": "chk_f4ee81a4f9d034"
+  },
+  {
+    "vector_id": "vec_000433",
+    "topic_id": 1,
+    "x": 8.680373191833496,
+    "y": 8.906570434570312,
+    "embedding_index": 433,
+    "source_chunk_id": "chk_8903f1915c5111"
+  },
+  {
+    "vector_id": "vec_000434",
+    "topic_id": 1,
+    "x": 8.325725555419922,
+    "y": 8.94107723236084,
+    "embedding_index": 434,
+    "source_chunk_id": "chk_d6f2dd03c330d0"
+  },
+  {
+    "vector_id": "vec_000435",
+    "topic_id": 1,
+    "x": 8.246366500854492,
+    "y": 8.205442428588867,
+    "embedding_index": 435,
+    "source_chunk_id": "chk_d68c24011b5406"
+  },
+  {
+    "vector_id": "vec_000436",
+    "topic_id": 1,
+    "x": 8.134174346923828,
+    "y": 8.010807991027832,
+    "embedding_index": 436,
+    "source_chunk_id": "chk_3d4160b15decec"
+  },
+  {
+    "vector_id": "vec_000437",
+    "topic_id": 1,
+    "x": 8.25130844116211,
+    "y": 8.225905418395996,
+    "embedding_index": 437,
+    "source_chunk_id": "chk_8b5055fc30686d"
+  },
+  {
+    "vector_id": "vec_000438",
+    "topic_id": 1,
+    "x": 8.07595443725586,
+    "y": 8.070297241210938,
+    "embedding_index": 438,
+    "source_chunk_id": "chk_53e6f4f36ac406"
+  },
+  {
+    "vector_id": "vec_000439",
+    "topic_id": 1,
+    "x": 8.205991744995117,
+    "y": 8.360203742980957,
+    "embedding_index": 439,
+    "source_chunk_id": "chk_71ebbcbd1344f3"
+  },
+  {
+    "vector_id": "vec_000440",
+    "topic_id": 1,
+    "x": 7.97711181640625,
+    "y": 8.014554977416992,
+    "embedding_index": 440,
+    "source_chunk_id": "chk_53bcbecbce8784"
+  },
+  {
+    "vector_id": "vec_000441",
+    "topic_id": 1,
+    "x": 7.121445178985596,
+    "y": 7.238958358764648,
+    "embedding_index": 441,
+    "source_chunk_id": "chk_d2736ca064ffda"
+  },
+  {
+    "vector_id": "vec_000442",
+    "topic_id": 1,
+    "x": 6.635115623474121,
+    "y": 7.530052185058594,
+    "embedding_index": 442,
+    "source_chunk_id": "chk_8ff385f9aaeea4"
+  },
+  {
+    "vector_id": "vec_000443",
+    "topic_id": 1,
+    "x": 6.657857894897461,
+    "y": 7.568666458129883,
+    "embedding_index": 443,
+    "source_chunk_id": "chk_ff0957901fedff"
+  },
+  {
+    "vector_id": "vec_000444",
+    "topic_id": 1,
+    "x": 6.635871887207031,
+    "y": 7.470828533172607,
+    "embedding_index": 444,
+    "source_chunk_id": "chk_7381b3740b7c85"
+  },
+  {
+    "vector_id": "vec_000445",
+    "topic_id": 1,
+    "x": 6.674985885620117,
+    "y": 7.4632086753845215,
+    "embedding_index": 445,
+    "source_chunk_id": "chk_5bb7868260c38d"
+  },
+  {
+    "vector_id": "vec_000446",
+    "topic_id": 1,
+    "x": 6.663802146911621,
+    "y": 7.438824653625488,
+    "embedding_index": 446,
+    "source_chunk_id": "chk_b51f19ea28c2eb"
+  },
+  {
+    "vector_id": "vec_000447",
+    "topic_id": 1,
+    "x": 6.620706558227539,
+    "y": 7.445639133453369,
+    "embedding_index": 447,
+    "source_chunk_id": "chk_73b8e525b27dcd"
+  },
+  {
+    "vector_id": "vec_000448",
+    "topic_id": 1,
+    "x": 6.753557205200195,
+    "y": 7.339041233062744,
+    "embedding_index": 448,
+    "source_chunk_id": "chk_037b89df8e90b5"
+  },
+  {
+    "vector_id": "vec_000449",
+    "topic_id": 1,
+    "x": 6.652279853820801,
+    "y": 7.402650833129883,
+    "embedding_index": 449,
+    "source_chunk_id": "chk_da21ddc9e8a6d1"
+  },
+  {
+    "vector_id": "vec_000450",
+    "topic_id": 1,
+    "x": 6.645815372467041,
+    "y": 7.429489612579346,
+    "embedding_index": 450,
+    "source_chunk_id": "chk_5178a7b772c4d8"
+  },
+  {
+    "vector_id": "vec_000451",
+    "topic_id": 1,
+    "x": 6.593995094299316,
+    "y": 7.424867630004883,
+    "embedding_index": 451,
+    "source_chunk_id": "chk_00691bd62a1b25"
+  },
+  {
+    "vector_id": "vec_000452",
+    "topic_id": 1,
+    "x": 6.76967716217041,
+    "y": 7.3658528327941895,
+    "embedding_index": 452,
+    "source_chunk_id": "chk_5b3b2b31a3932b"
+  },
+  {
+    "vector_id": "vec_000453",
+    "topic_id": 1,
+    "x": 7.237205505371094,
+    "y": 7.569140911102295,
+    "embedding_index": 453,
+    "source_chunk_id": "chk_99b7708157ebc7"
+  },
+  {
+    "vector_id": "vec_000454",
+    "topic_id": 1,
+    "x": 8.83464527130127,
+    "y": 8.6405668258667,
+    "embedding_index": 454,
+    "source_chunk_id": "chk_bae869cc8876a7"
+  },
+  {
+    "vector_id": "vec_000455",
+    "topic_id": 1,
+    "x": 7.592573165893555,
+    "y": 7.630671501159668,
+    "embedding_index": 455,
+    "source_chunk_id": "chk_621ced216132d1"
+  },
+  {
+    "vector_id": "vec_000456",
+    "topic_id": 1,
+    "x": 7.36846399307251,
+    "y": 7.694233417510986,
+    "embedding_index": 456,
+    "source_chunk_id": "chk_b5996f0ed16c14"
+  },
+  {
+    "vector_id": "vec_000457",
+    "topic_id": 1,
+    "x": 7.58574104309082,
+    "y": 7.620798110961914,
+    "embedding_index": 457,
+    "source_chunk_id": "chk_988c869205117c"
+  },
+  {
+    "vector_id": "vec_000458",
+    "topic_id": 1,
+    "x": 7.559727191925049,
+    "y": 7.545787334442139,
+    "embedding_index": 458,
+    "source_chunk_id": "chk_b2a85b84709cc1"
+  },
+  {
+    "vector_id": "vec_000459",
+    "topic_id": 1,
+    "x": 7.299559116363525,
+    "y": 7.1555609703063965,
+    "embedding_index": 459,
+    "source_chunk_id": "chk_6a48aacfde8099"
+  },
+  {
+    "vector_id": "vec_000460",
+    "topic_id": 1,
+    "x": 7.928488254547119,
+    "y": 7.518452167510986,
+    "embedding_index": 460,
+    "source_chunk_id": "chk_001f17c4329397"
+  },
+  {
+    "vector_id": "vec_000461",
+    "topic_id": 1,
+    "x": 7.091008186340332,
+    "y": 7.922744274139404,
+    "embedding_index": 461,
+    "source_chunk_id": "chk_c5b2edb7247853"
+  },
+  {
+    "vector_id": "vec_000462",
+    "topic_id": 1,
+    "x": 7.069894790649414,
+    "y": 7.917786121368408,
+    "embedding_index": 462,
+    "source_chunk_id": "chk_a435318be78695"
+  },
+  {
+    "vector_id": "vec_000463",
+    "topic_id": 1,
+    "x": 7.077228546142578,
+    "y": 7.937375068664551,
+    "embedding_index": 463,
+    "source_chunk_id": "chk_7030c888f76b33"
+  },
+  {
+    "vector_id": "vec_000464",
+    "topic_id": 1,
+    "x": 7.0758056640625,
+    "y": 7.9131598472595215,
+    "embedding_index": 464,
+    "source_chunk_id": "chk_1b7960006cdf30"
+  },
+  {
+    "vector_id": "vec_000465",
+    "topic_id": 1,
+    "x": 7.317266941070557,
+    "y": 7.8446855545043945,
+    "embedding_index": 465,
+    "source_chunk_id": "chk_41e81d68019f1b"
+  },
+  {
+    "vector_id": "vec_000466",
+    "topic_id": 2,
+    "x": 14.298340797424316,
+    "y": 2.8194401264190674,
+    "embedding_index": 466,
+    "source_chunk_id": "chk_5c4f2009a8c420"
+  },
+  {
+    "vector_id": "vec_000467",
+    "topic_id": 1,
+    "x": 7.082160472869873,
+    "y": 7.79805850982666,
+    "embedding_index": 467,
+    "source_chunk_id": "chk_d8a849ffee93bf"
+  },
+  {
+    "vector_id": "vec_000468",
+    "topic_id": 2,
+    "x": 15.5376558303833,
+    "y": 3.238802194595337,
+    "embedding_index": 468,
+    "source_chunk_id": "chk_b5a78e8c0b638b"
+  },
+  {
+    "vector_id": "vec_000469",
+    "topic_id": 2,
+    "x": 15.449126243591309,
+    "y": 3.2299935817718506,
+    "embedding_index": 469,
+    "source_chunk_id": "chk_d5e870c0ae31f9"
+  },
+  {
+    "vector_id": "vec_000470",
+    "topic_id": 2,
+    "x": 14.719122886657715,
+    "y": 3.376183271408081,
+    "embedding_index": 470,
+    "source_chunk_id": "chk_4299578780a49f"
+  },
+  {
+    "vector_id": "vec_000471",
+    "topic_id": 0,
+    "x": 10.093780517578125,
+    "y": 5.0739359855651855,
+    "embedding_index": 471,
+    "source_chunk_id": "chk_851fc7d828552b"
+  },
+  {
+    "vector_id": "vec_000472",
+    "topic_id": 2,
+    "x": 15.550868034362793,
+    "y": 3.2585108280181885,
+    "embedding_index": 472,
+    "source_chunk_id": "chk_ce5c758c4ed57a"
+  },
+  {
+    "vector_id": "vec_000473",
+    "topic_id": 0,
+    "x": 11.219901084899902,
+    "y": 3.124295234680176,
+    "embedding_index": 473,
+    "source_chunk_id": "chk_4ae141e137909f"
+  }
+]

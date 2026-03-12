@@ -1,0 +1,55 @@
+{
+  "document_count": 1,
+  "chunk_count": 196,
+  "leaf_count": 10,
+  "node_count": 13,
+  "tree_levels": 3,
+  "leaf_size_distribution": {
+    "12": 7,
+    "11": 1,
+    "5": 1,
+    "8": 1
+  },
+  "embedding_cache_hits": 73,
+  "embedding_cache_misses": 35,
+  "bertopic_stats": {
+    "topics": 7,
+    "outliers": 33,
+    "split_ops": 3,
+    "merge_ops": 32,
+    "recursive_levels": 2,
+    "parent_topic_runs": 2,
+    "chunk_type_distribution": {
+      "heading": 29,
+      "body_paragraph": 72,
+      "figures_captions": 7,
+      "tables": 27,
+      "references": 59,
+      "code_pseudocode": 2
+    },
+    "profile_chunk_type_distribution": {
+      "body_paragraph": 72,
+      "figures_captions": 7,
+      "tables": 27,
+      "code_pseudocode": 2
+    },
+    "profile_chunk_count": 108,
+    "profile_fallback_used": false
+  },
+  "timings": {
+    "parse": 27.275572583079338,
+    "chunk": 0.23075070790946484,
+    "embed": 14.43523524980992,
+    "leaf_build": 12.16821812512353,
+    "tree_build": 0.017520083114504814
+  },
+  "integrity_checks": {
+    "chunk_integrity": true,
+    "tree_integrity": true
+  },
+  "run_id": "20260311-083413--2401-18059v1",
+  "paper_slug": "2401-18059v1",
+  "source_path": "/Users/bobuk/Desktop/profile/tests/fixtures/docs/2401.18059v1.pdf",
+  "created_at": "2026-03-11T08:34:13.805659+00:00",
+  "warnings": []
+}
