@@ -15,6 +15,7 @@ class Document:
 @dataclass(slots=True)
 class SectionSpan:
     doc_id: str
+    source_path: str
     section_path: list[str]
     text: str
     order_index: int
@@ -31,6 +32,7 @@ class SectionSpan:
 class Chunk:
     chunk_id: str
     doc_id: str
+    doc_source_path: str
     section_path: list[str]
     chunk_index: int
     text: str
@@ -87,6 +89,8 @@ class BuildReport:
     run_id: str = ""
     paper_slug: str = ""
     source_path: str = ""
+    run_type: str = "document"
+    embedding_model: str = ""
     created_at: str = ""
     warnings: list[str] = field(default_factory=list)
 

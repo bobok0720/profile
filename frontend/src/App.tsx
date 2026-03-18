@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ClusterDrilldownView } from './components/ClusterDrilldownView';
 import { ControlBar } from './components/ControlBar';
 import { DetailPanel } from './components/DetailPanel';
@@ -21,11 +21,12 @@ import { loadClusterPoints } from './utils/clusterPoints';
 import { loadChunkIndex } from './utils/chunks';
 import { computeFilterSets } from './utils/filtering';
 import { projectCentroids } from './utils/projection';
+import { normalizeQuery, resolveQueryRoute } from './utils/queryRouter';
 import { searchNodes } from './utils/search';
 import { computeChildClusterBreakdown, computeNodeStructureStats } from './utils/structure';
 import { buildPathToRoot, loadRawTreeData, transformRawTreeData } from './utils/treeData';
 
-const RUN_INDEX_CANDIDATES = ['/out/runs/index.json', '/data/runs/index.json', '../out/runs/index.json'];
+const RUN_INDEX_CANDIDATES = ['/data/runs/index.json', '/out/runs/index.json', '../out/runs/index.json'];
 const LEGACY_BASE_CANDIDATES = ['/out', '/data', '../out'];
 
 function contextPathForNode(
@@ -60,6 +61,11 @@ function baseCandidatesForRun(run: RunManifestRecord): string[] {
   candidates.push(`../out/runs/${run.run_id}`);
 
   return [...new Set(candidates)];
+}
+
+function formatRunLabel(run: RunManifestRecord): string {
+  const scope = run.run_type === 'corpus' ? `Corpus (${run.document_count ?? 0} docs)` : 'Document';
+  return `${scope}: ${run.paper_slug} · ${new Date(run.created_at).toLocaleString()}`;
 }
 
 async function loadRunManifest(): Promise<RunManifestRecord[]> {
@@ -105,6 +111,19 @@ async function loadRunData(
   throw new Error(`Failed to load run data for ${run.run_id}`);
 }
 
+async function loadRunChunksOnly(run: RunManifestRecord): Promise<Record<string, ChunkRecord>> {
+  for (const base of baseCandidatesForRun(run)) {
+    try {
+      const normalized = normalizeBasePath(base);
+      const chunks = await loadChunkIndex(normalized);
+      if (Object.keys(chunks).length > 0) return chunks;
+    } catch {
+      // Try next candidate.
+    }
+  }
+  return {};
+}
+
 async function loadLegacyData(): Promise<{
   raw: RawKBTreeData;
   chunks: Record<string, ChunkRecord>;
@@ -125,6 +144,55 @@ async function loadLegacyData(): Promise<{
     }
   }
   throw new Error('Failed to load tree data from run index and legacy locations.');
+}
+
+async function loadLegacyChunksOnly(): Promise<Record<string, ChunkRecord>> {
+  for (const base of LEGACY_BASE_CANDIDATES) {
+    try {
+      const normalized = normalizeBasePath(base);
+      const chunks = await loadChunkIndex(normalized);
+      if (Object.keys(chunks).length > 0) return chunks;
+    } catch {
+      // Try next candidate.
+    }
+  }
+  return {};
+}
+
+function queryTokens(query: string): string[] {
+  return query
+    .split(/[^a-z0-9]+/g)
+    .map((token) => token.trim())
+    .filter((token) => token.length >= 3);
+}
+
+function chunkRouteScore(normalizedQuery: string, tokens: string[], chunk: ChunkRecord): number {
+  const chunkId = chunk.chunkId.toLowerCase();
+  const docTitle = chunk.docTitle.toLowerCase();
+  const docId = chunk.docId.toLowerCase();
+  const section = `${chunk.majorSection} ${chunk.subsection} ${chunk.sectionPath.join(' ')}`.toLowerCase();
+  const text = chunk.text.toLowerCase();
+
+  let score = 0;
+
+  if (chunkId === normalizedQuery) score += 1200;
+  if (docId === normalizedQuery || docTitle === normalizedQuery) score += 900;
+  if (docTitle.includes(normalizedQuery)) score += 360;
+  if (docId.includes(normalizedQuery)) score += 320;
+  if (section.includes(normalizedQuery)) score += 260;
+  if (text.includes(normalizedQuery)) score += 160;
+
+  for (const token of tokens) {
+    if (chunkId.includes(token)) score += 180;
+    if (docTitle.includes(token) || docId.includes(token)) score += 90;
+    if (section.includes(token)) score += 40;
+    if (text.includes(token)) score += 20;
+  }
+
+  if (chunk.indexTier === 'primary') score += 8;
+  if (chunk.retrievalPriority === 'high') score += 8;
+
+  return score;
 }
 
 export default function App() {
@@ -153,10 +221,18 @@ export default function App() {
   });
 
   const [query, setQuery] = useState('');
+  const [routeStatus, setRouteStatus] = useState('');
+  const [pendingAutoChunkRoute, setPendingAutoChunkRoute] = useState<{
+    runId: string;
+    chunkId: string;
+    docLabel: string;
+    sourcePath: string;
+  } | null>(null);
   const [showParentLinks, setShowParentLinks] = useState(true);
   const [pcaScope, setPcaScope] = useState<PcaScope>('global');
   const [graphMode, setGraphMode] = useState<GraphMode>('clusters');
   const [compositionViewMode, setCompositionViewMode] = useState<'clusters' | 'chunks'>('clusters');
+  const routeChunkCacheRef = useRef<Record<string, Record<string, ChunkRecord>>>({});
 
   useEffect(() => {
     let isMounted = true;
@@ -203,6 +279,8 @@ export default function App() {
         setDrillMode('clusters');
         setChunkOwnerId(null);
         setSelectedChunkId(null);
+        setRouteStatus('');
+        setPendingAutoChunkRoute(null);
         setFilterState((prev) => ({ ...prev, levelMin: 0, levelMax: transformed.maxLevel }));
       } catch (error) {
         if (!isMounted) return;
@@ -215,6 +293,11 @@ export default function App() {
       isMounted = false;
     };
   }, [selectedRunId, availableRuns]);
+
+  const handleQueryChange = useCallback((value: string) => {
+    setQuery(value);
+    setRouteStatus('');
+  }, []);
 
   const searchResultIds = useMemo(() => {
     if (!data) return [];
@@ -229,6 +312,68 @@ export default function App() {
       .map((nodeId) => data.nodeIndex[nodeId])
       .filter((node): node is KBNode => Boolean(node));
   }, [data, searchResultIds]);
+
+  const nodeIdSet = useMemo(() => {
+    if (!data) return new Set<string>();
+    return new Set(Object.keys(data.nodeIndex));
+  }, [data]);
+
+  const chunkIdSet = useMemo(() => new Set(Object.keys(chunkIndex)), [chunkIndex]);
+
+  const chunkToLeafNodeId = useMemo(() => {
+    const map: Record<string, string> = {};
+    for (const point of clusterPoints) {
+      if (!point.chunkId || !point.leafNodeId) continue;
+      if (!data?.nodeIndex[point.leafNodeId]) continue;
+      if (!map[point.chunkId]) {
+        map[point.chunkId] = point.leafNodeId;
+      }
+    }
+    return map;
+  }, [clusterPoints, data]);
+
+  const chunkToFallbackOwnerId = useMemo(() => {
+    if (!data) return {} as Record<string, string>;
+
+    const descendantChunkIdsByNode = new Map<string, Set<string>>();
+    const collectDescendantChunks = (nodeId: string): Set<string> => {
+      const cached = descendantChunkIdsByNode.get(nodeId);
+      if (cached) return cached;
+
+      const node = data.nodeIndex[nodeId];
+      const collected = new Set<string>(node?.directChildChunkIds ?? []);
+      const childIds = data.childrenById[nodeId] ?? [];
+      for (const childId of childIds) {
+        const childChunks = collectDescendantChunks(childId);
+        for (const chunkId of childChunks) {
+          collected.add(chunkId);
+        }
+      }
+
+      descendantChunkIdsByNode.set(nodeId, collected);
+      return collected;
+    };
+
+    for (const nodeId of Object.keys(data.nodeIndex)) {
+      collectDescendantChunks(nodeId);
+    }
+
+    const ownerByChunk: Record<string, string> = {};
+    const sortedNodes = data.nodes
+      .slice()
+      .sort((a, b) => b.level - a.level || a.nodeId.localeCompare(b.nodeId));
+    for (const node of sortedNodes) {
+      const chunkIds = descendantChunkIdsByNode.get(node.nodeId);
+      if (!chunkIds) continue;
+      for (const chunkId of chunkIds) {
+        if (!ownerByChunk[chunkId]) {
+          ownerByChunk[chunkId] = node.nodeId;
+        }
+      }
+    }
+
+    return ownerByChunk;
+  }, [data]);
 
   const filterSets = useMemo(() => {
     if (!data) {
@@ -349,6 +494,59 @@ export default function App() {
     [data],
   );
 
+  const handleRouteToChunk = useCallback(
+    (chunkId: string): boolean => {
+      if (!data) return false;
+      const ownerId = chunkToLeafNodeId[chunkId] ?? chunkToFallbackOwnerId[chunkId] ?? null;
+      if (!ownerId || !data.nodeIndex[ownerId]) return false;
+
+      setSelectedId(ownerId);
+      setSelectedChunkId(chunkId);
+      setCompositionViewMode('chunks');
+      setDrillMode('chunks');
+      setChunkOwnerId(ownerId);
+      setDrillPath(contextPathForNode(ownerId, data.parentById, data.rootId));
+      return true;
+    },
+    [data, chunkToLeafNodeId, chunkToFallbackOwnerId],
+  );
+
+  useEffect(() => {
+    if (!pendingAutoChunkRoute) return;
+    if (pendingAutoChunkRoute.runId !== selectedRunId) return;
+
+    if (handleRouteToChunk(pendingAutoChunkRoute.chunkId)) {
+      const source = pendingAutoChunkRoute.sourcePath ? ` (${pendingAutoChunkRoute.sourcePath})` : '';
+      setRouteStatus(
+        `Auto-routed to PDF ${pendingAutoChunkRoute.docLabel}${source} -> chunk ${pendingAutoChunkRoute.chunkId}`,
+      );
+    } else {
+      setRouteStatus(`Auto-selected run but failed to route chunk ${pendingAutoChunkRoute.chunkId}`);
+    }
+    setPendingAutoChunkRoute(null);
+  }, [pendingAutoChunkRoute, selectedRunId, handleRouteToChunk]);
+
+  const resolveChunksForRun = useCallback(
+    async (runId: string): Promise<Record<string, ChunkRecord>> => {
+      if (runId === selectedRunId) return chunkIndex;
+
+      const cached = routeChunkCacheRef.current[runId];
+      if (cached) return cached;
+
+      let loaded: Record<string, ChunkRecord> = {};
+      if (runId === '__legacy__') {
+        loaded = await loadLegacyChunksOnly();
+      } else {
+        const run = availableRuns.find((item) => item.run_id === runId) ?? null;
+        if (run) loaded = await loadRunChunksOnly(run);
+      }
+
+      routeChunkCacheRef.current[runId] = loaded;
+      return loaded;
+    },
+    [selectedRunId, chunkIndex, availableRuns],
+  );
+
   const handleClusterClick = useCallback(
     (nodeId: string) => {
       if (!data) return;
@@ -424,10 +622,163 @@ export default function App() {
 
   const handleSelectSearchResult = useCallback(
     (nodeId: string) => {
+      setRouteStatus('');
       handleSelectNode(nodeId);
     },
     [handleSelectNode],
   );
+
+  const handleSubmitQuery = useCallback(() => {
+    if (!data) return;
+
+    const normalized = normalizeQuery(query);
+    if (!normalized) {
+      setRouteStatus('');
+      return;
+    }
+
+    const route = resolveQueryRoute({
+      query,
+      nodeIndex: data.nodeIndex,
+      chunkIndex,
+      nodeIdSet,
+      chunkIdSet,
+      availableRuns,
+    });
+
+    if (route.intent === 'run' && route.matchedRunId) {
+      if (route.matchedRunId !== selectedRunId) {
+        setSelectedRunId(route.matchedRunId);
+        setRouteStatus(`Switched to run ${route.matchedRunId}`);
+      } else if (route.matchedSourcePath && route.matchedSourcePath.toLowerCase().endsWith('.pdf')) {
+        window.open(`file://${route.matchedSourcePath}`, '_blank');
+        setRouteStatus(`Opened source PDF ${route.matchedSourcePath}`);
+      } else {
+        setRouteStatus(`Run ${route.matchedRunId} is already active`);
+      }
+      return;
+    }
+
+    if (route.intent === 'chunk_id' && route.matchedChunkId) {
+      if (handleRouteToChunk(route.matchedChunkId)) {
+        const ownerId = chunkToLeafNodeId[route.matchedChunkId] ?? chunkToFallbackOwnerId[route.matchedChunkId] ?? 'unknown';
+        setRouteStatus(`Routed to ${route.matchedChunkId} in ${ownerId}`);
+      } else {
+        setRouteStatus(`Chunk ${route.matchedChunkId} found, owner unavailable`);
+      }
+      return;
+    }
+
+    if (route.intent === 'node_id' && route.matchedNodeId) {
+      if (data.nodeIndex[route.matchedNodeId]) {
+        handleSelectNode(route.matchedNodeId);
+        setRouteStatus(`Routed to cluster ${route.matchedNodeId}`);
+      } else {
+        setRouteStatus(`Cluster ${route.matchedNodeId} was not found in active run`);
+      }
+      return;
+    }
+
+    if (route.intent === 'document' && route.matchedChunkId) {
+      if (handleRouteToChunk(route.matchedChunkId)) {
+        const label = route.matchedDocTitle || route.matchedDocId || route.matchedChunkId;
+        setRouteStatus(`Routed to document ${label} via ${route.matchedChunkId}`);
+      } else {
+        setRouteStatus(`Document match found but chunk ${route.matchedChunkId} was not routable`);
+      }
+      return;
+    }
+
+    if (route.intent === 'document' && route.matchedSourcePath) {
+      window.open(`file://${route.matchedSourcePath}`, '_blank');
+      setRouteStatus(`Opened PDF ${route.matchedSourcePath}`);
+      return;
+    }
+
+    setRouteStatus(`Finding best PDF/cluster/chunk for "${normalized}"...`);
+
+    const tokenized = queryTokens(normalized);
+    const candidateRunIds = [selectedRunId, ...availableRuns.map((run) => run.run_id), '__legacy__'].filter(
+      (runId, index, list) => Boolean(runId) && list.indexOf(runId) === index,
+    );
+
+    void (async () => {
+      let best:
+        | {
+            runId: string;
+            chunkId: string;
+            score: number;
+            docLabel: string;
+            sourcePath: string;
+          }
+        | null = null;
+
+      for (const runId of candidateRunIds) {
+        const chunks = await resolveChunksForRun(runId);
+        const entries = Object.values(chunks);
+        if (entries.length === 0) continue;
+
+        const runSourcePath =
+          availableRuns.find((run) => run.run_id === runId)?.source_path ?? (runId === '__legacy__' ? 'legacy' : '');
+        for (const chunk of entries) {
+          const score = chunkRouteScore(normalized, tokenized, chunk);
+          if (score <= 0) continue;
+
+          if (
+            !best ||
+            score > best.score ||
+            (score === best.score && `${runId}:${chunk.chunkId}`.localeCompare(`${best.runId}:${best.chunkId}`) < 0)
+          ) {
+            best = {
+              runId,
+              chunkId: chunk.chunkId,
+              score,
+              docLabel: chunk.docTitle || chunk.docId,
+              sourcePath: runSourcePath,
+            };
+          }
+        }
+      }
+
+      if (!best) {
+        setRouteStatus(`No route match for "${normalized}"`);
+        return;
+      }
+
+      if (best.runId !== selectedRunId) {
+        setPendingAutoChunkRoute({
+          runId: best.runId,
+          chunkId: best.chunkId,
+          docLabel: best.docLabel,
+          sourcePath: best.sourcePath,
+        });
+        setSelectedRunId(best.runId);
+        setRouteStatus(`Auto-selected PDF ${best.docLabel}, loading run ${best.runId}...`);
+        return;
+      }
+
+      if (handleRouteToChunk(best.chunkId)) {
+        const source = best.sourcePath ? ` (${best.sourcePath})` : '';
+        setRouteStatus(`Auto-routed to PDF ${best.docLabel}${source} -> chunk ${best.chunkId}`);
+      } else {
+        setRouteStatus(`Auto-match found (${best.chunkId}) but routing failed`);
+      }
+    })();
+  }, [
+    data,
+    query,
+    chunkIndex,
+    nodeIdSet,
+    chunkIdSet,
+    availableRuns,
+    handleSelectNode,
+    handleRouteToChunk,
+    resolveChunksForRun,
+    chunkToLeafNodeId,
+    chunkToFallbackOwnerId,
+    selectedRunId,
+    setSelectedRunId,
+  ]);
 
   if (loadingError) {
     return <div className="status-screen">{loadingError}</div>;
@@ -463,7 +814,7 @@ export default function App() {
           >
             {availableRuns.map((run) => (
               <option key={run.run_id} value={run.run_id}>
-                {run.paper_slug} · {new Date(run.created_at).toLocaleString()}
+                {formatRunLabel(run)}
               </option>
             ))}
             <option value="__legacy__">Legacy single output</option>
@@ -482,8 +833,10 @@ export default function App() {
           showParentLinks={showParentLinks}
           pcaScope={pcaScope}
           graphMode={graphMode}
+          routeStatus={routeStatus}
           onFilterChange={setFilterState}
-          onQueryChange={setQuery}
+          onQueryChange={handleQueryChange}
+          onQuerySubmit={handleSubmitQuery}
           onSelectSearchResult={handleSelectSearchResult}
           onToggleParentLinks={setShowParentLinks}
           onPcaScopeChange={setPcaScope}

@@ -9,6 +9,7 @@ def _mk_chunk(i: int) -> Chunk:
     return Chunk(
         chunk_id=f"c{i}",
         doc_id=f"d{i % 3}",
+        doc_source_path=f"/tmp/doc_{i % 3}.txt",
         section_path=["S"],
         chunk_index=i,
         text=f"topic text {i} about retrieval pipelines and embeddings",

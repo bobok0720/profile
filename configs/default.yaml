@@ -46,9 +46,22 @@ chunking:
 
 embedding:
   backend: "sentence_transformers"
+  # backend: "voyage"
   model_name: "BAAI/bge-large-en-v1.5"
+  # model_name: "voyage-3-large"
   batch_size: 16
   cache_path: ".cache/embeddings.sqlite"
+  # leave blank to use VOYAGE_API_KEY from environment
+  api_key: ""
+  api_base_url: "https://api.voyageai.com/v1/embeddings"
+  input_type: ""
+  request_timeout_seconds: 120
+  # safe defaults for low-tier Voyage rate limits (enable when backend=voyage)
+  # voyage_min_seconds_between_requests: 20
+  # voyage_max_retries: 30
+  # voyage_retry_backoff_seconds: 5
+  # voyage_max_retry_backoff_seconds: 60
+  e5_mistral_query_instruction: "Given a user question, retrieve passages that answer it."
 
 bertopic:
   leaf_target_min: 5
@@ -71,11 +84,27 @@ summarization:
   max_summary_words: 80
   keyword_top_k: 8
 
+qa:
+  enabled: true
+  api_host: "127.0.0.1"
+  api_port: 8787
+  top_k: 8
+  max_context_chunks: 8
+  max_chunk_chars: 900
+  openai_model: "qwen3-omni-flash"
+  api_base_url: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+  answer_max_output_tokens: 700
+  request_timeout_seconds: 60
+
 output:
   dir: "out"
   runs_dir: "out/runs"
   mode: "per_paper"
   skip_existing: false
+  corpus:
+    enabled: false
+    slug: ""
+    label: ""
   latest_pointer_file: "out/latest_run.json"
   chunks_file: "chunks.jsonl"
   leaf_nodes_file: "leaf_nodes.json"

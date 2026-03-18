@@ -15,6 +15,7 @@ class Config:
     embedding: dict[str, Any]
     bertopic: dict[str, Any]
     summarization: dict[str, Any]
+    qa: dict[str, Any]
     output: dict[str, Any]
     runtime: dict[str, Any] = field(default_factory=dict)
 
@@ -63,6 +64,15 @@ DEFAULT_CONFIG = {
         "model_name": "BAAI/bge-large-en-v1.5",
         "batch_size": 16,
         "cache_path": ".cache/embeddings.sqlite",
+        "api_key": "",
+        "api_base_url": "https://api.voyageai.com/v1/embeddings",
+        "input_type": "",
+        "request_timeout_seconds": 120,
+        "voyage_max_retries": 8,
+        "voyage_min_seconds_between_requests": 0,
+        "voyage_retry_backoff_seconds": 2,
+        "voyage_max_retry_backoff_seconds": 60,
+        "e5_mistral_query_instruction": "Given a user question, retrieve passages that answer it.",
     },
     "bertopic": {
         "leaf_target_min": 5,
@@ -78,11 +88,28 @@ DEFAULT_CONFIG = {
         "max_summary_words": 80,
         "keyword_top_k": 8,
     },
+    "qa": {
+        "enabled": True,
+        "api_host": "127.0.0.1",
+        "api_port": 8787,
+        "top_k": 8,
+        "max_context_chunks": 8,
+        "max_chunk_chars": 900,
+        "openai_model": "qwen3-omni-flash",
+        "api_base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "answer_max_output_tokens": 700,
+        "request_timeout_seconds": 60,
+    },
     "output": {
         "dir": "out",
         "runs_dir": "out/runs",
         "mode": "per_paper",
         "skip_existing": True,
+        "corpus": {
+            "enabled": False,
+            "slug": "",
+            "label": "",
+        },
         "latest_pointer_file": "out/latest_run.json",
         "chunks_file": "chunks.jsonl",
         "leaf_nodes_file": "leaf_nodes.json",

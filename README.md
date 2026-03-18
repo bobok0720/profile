@@ -57,3 +57,50 @@ Notes:
   - `cp -R out/runs frontend/public/data/`
   - Then refresh the app and choose a run from the top-right selector.
 - Legacy fallback still works with `frontend/public/data/tree_profile.json` and `chunks.jsonl`.
+
+## Local RAG QA API
+
+Run local QA service (required for grounded answer panel in Tree Explorer):
+
+```bash
+export DASHSCOPE_API_KEY=your_key_here
+# optional fallback if you prefer OPENAI_API_KEY naming:
+# export OPENAI_API_KEY=$DASHSCOPE_API_KEY
+kb-profile serve-qa --config configs/default.yaml
+```
+
+Current default QA model in config is `qwen3-omni-flash` via DashScope compatible endpoint.
+The backend accepts either `DASHSCOPE_API_KEY` or `OPENAI_API_KEY`.
+
+Health check:
+
+```bash
+curl http://127.0.0.1:8787/health
+```
+
+Example retrieval request:
+
+```bash
+curl -s http://127.0.0.1:8787/api/ask \
+  -H "Content-Type: application/json" \
+  -d '{
+    "run_id": "20260311-083539--advanced-classical-mechanics",
+    "query": "what is the Kaplan-Yorke relation",
+    "top_k": 8
+  }'
+```
+
+Optional request fields:
+- `embedding_model`: override the primary retriever model for this request.
+
+Voyage embedding backend:
+- Set `embedding.backend: "voyage"` and `embedding.model_name` (for example `voyage-3-large`).
+- Set `VOYAGE_API_KEY` in your environment (or `embedding.api_key` in config).
+- Optional: set `embedding.api_base_url` if you are using a custom endpoint.
+- Ready config preset: `configs/voyage.yaml`.
+- For reduced Voyage limits, use throttling knobs:
+  - `embedding.voyage_min_seconds_between_requests` (example `20`)
+  - `embedding.voyage_max_retries` (example `30`)
+  - `embedding.batch_size` (example `12`)
+
+When frontend dev server is running, it proxies `/api/*` to `http://127.0.0.1:8787`.

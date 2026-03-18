@@ -7,6 +7,10 @@ interface RawVectorClusterPoint {
   y?: unknown;
   embedding_index?: unknown;
   source_chunk_id?: unknown;
+  leaf_node_id?: unknown;
+  doc_id?: unknown;
+  doc_title?: unknown;
+  doc_source_path?: unknown;
 }
 
 function normalizeVectorClusterPoint(raw: RawVectorClusterPoint): VectorClusterPoint | null {
@@ -23,6 +27,10 @@ function normalizeVectorClusterPoint(raw: RawVectorClusterPoint): VectorClusterP
     y: raw.y,
     embeddingIndex: Math.trunc(raw.embedding_index),
     sourceChunkId: typeof raw.source_chunk_id === 'string' ? raw.source_chunk_id : undefined,
+    leafNodeId: typeof raw.leaf_node_id === 'string' ? raw.leaf_node_id : undefined,
+    docId: typeof raw.doc_id === 'string' ? raw.doc_id : undefined,
+    docTitle: typeof raw.doc_title === 'string' ? raw.doc_title : undefined,
+    docSourcePath: typeof raw.doc_source_path === 'string' ? raw.doc_source_path : undefined,
   };
 }
 

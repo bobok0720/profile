@@ -1,0 +1,15 @@
+embedding:
+  backend: "voyage"
+  model_name: "voyage-3-large"
+  batch_size: 12
+  # leave empty to use VOYAGE_API_KEY from environment
+  api_key: ""
+  api_base_url: "https://api.voyageai.com/v1/embeddings"
+  request_timeout_seconds: 120
+  voyage_min_seconds_between_requests: 20
+  voyage_max_retries: 30
+  voyage_retry_backoff_seconds: 5
+  voyage_max_retry_backoff_seconds: 60
+
+output:
+  skip_existing: true

@@ -3,6 +3,7 @@ import type { ChunkRecord } from '../types';
 interface RawChunkLine {
   chunk_id?: unknown;
   doc_id?: unknown;
+  doc_source_path?: unknown;
   text?: unknown;
   doc_title?: unknown;
   chunk_index?: unknown;
@@ -26,6 +27,7 @@ function normalizeChunkLine(raw: RawChunkLine): ChunkRecord | null {
   return {
     chunkId: raw.chunk_id,
     docId: typeof raw.doc_id === 'string' ? raw.doc_id : 'unknown_doc',
+    docSourcePath: typeof raw.doc_source_path === 'string' ? raw.doc_source_path : '',
     text: typeof raw.text === 'string' ? raw.text : '',
     docTitle: typeof raw.doc_title === 'string' ? raw.doc_title : '',
     chunkIndex: typeof raw.chunk_index === 'number' && Number.isFinite(raw.chunk_index) ? raw.chunk_index : -1,

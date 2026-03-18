@@ -6,7 +6,7 @@ import { loadClusterPoints } from './utils/clusterPoints';
 import { loadChunkIndex } from './utils/chunks';
 import { loadVectorClusters } from './utils/vectorClusters';
 
-const RUN_INDEX_CANDIDATES = ['/out/runs/index.json', '/data/runs/index.json', '../out/runs/index.json'];
+const RUN_INDEX_CANDIDATES = ['/data/runs/index.json', '/out/runs/index.json', '../out/runs/index.json'];
 const LEGACY_BASE_CANDIDATES = ['/out', '/data', '../out'];
 
 function normalizeBasePath(path: string): string {
@@ -31,6 +31,11 @@ function baseCandidatesForRun(run: RunManifestRecord): string[] {
   candidates.push(`../out/runs/${run.run_id}`);
 
   return [...new Set(candidates)];
+}
+
+function formatRunLabel(run: RunManifestRecord): string {
+  const scope = run.run_type === 'corpus' ? `Corpus (${run.document_count ?? 0} docs)` : 'Document';
+  return `${scope}: ${run.paper_slug} · ${new Date(run.created_at).toLocaleString()}`;
 }
 
 async function hasRunMarker(basePath: string): Promise<boolean> {
@@ -174,7 +179,11 @@ export function ClustersApp() {
         const runs = await loadRunManifest();
         if (!isMounted) return;
         setAvailableRuns(runs);
-        setSelectedRunId(runs.length > 0 ? runs[0].run_id : '__legacy__');
+        if (runs.length > 0) {
+          setSelectedRunId(runs[0].run_id);
+        } else {
+          setSelectedRunId('__legacy__');
+        }
       } catch (error) {
         if (!isMounted) return;
         setLoadingError(error instanceof Error ? error.message : String(error));
@@ -248,6 +257,11 @@ export function ClustersApp() {
 
   const topicCount = useMemo(() => new Set(vectorPoints.map((point) => point.topicId)).size, [vectorPoints]);
   const chunkClusterCount = useMemo(() => new Set(chunkPoints.map((point) => point.leafNodeId)).size, [chunkPoints]);
+  const selectedRun = useMemo(
+    () => (selectedRunId === '__legacy__' ? null : availableRuns.find((run) => run.run_id === selectedRunId) ?? null),
+    [availableRuns, selectedRunId],
+  );
+  const selectedModelLabel = selectedRun?.embedding_model ?? 'Unknown';
 
   if (loadingError) {
     return <div className="status-screen">{loadingError}</div>;
@@ -265,6 +279,7 @@ export function ClustersApp() {
           <span>{topicCount} topics</span>
           <span>{chunkPoints.length} chunks</span>
           <span>{chunkClusterCount} leaf clusters</span>
+          <span>{selectedModelLabel}</span>
           <span>{activeBasePath || 'legacy'}</span>
         </div>
         <div className="topbar-run-selector">
@@ -272,7 +287,7 @@ export function ClustersApp() {
           <select id="run-select" value={selectedRunId} onChange={(event) => setSelectedRunId(event.target.value)}>
             {availableRuns.map((run) => (
               <option key={run.run_id} value={run.run_id}>
-                {run.paper_slug} · {new Date(run.created_at).toLocaleString()}
+                {formatRunLabel(run)}
               </option>
             ))}
             <option value="__legacy__">Legacy single output</option>

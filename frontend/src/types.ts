@@ -24,6 +24,9 @@ export interface RunManifestRecord {
   source_path: string;
   output_dir: string;
   created_at: string;
+  run_type?: 'document' | 'corpus';
+  document_count?: number;
+  embedding_model?: string;
   status: 'success' | 'failed';
   chunk_count?: number;
   node_count?: number;
@@ -84,6 +87,7 @@ export type PcaScope = 'global' | 'filtered';
 export interface ChunkRecord {
   chunkId: string;
   docId: string;
+  docSourcePath: string;
   text: string;
   docTitle: string;
   chunkIndex: number;
@@ -109,6 +113,7 @@ export interface ClusterPoint {
   y: number;
   docId: string;
   docTitle: string;
+  docSourcePath: string;
   chunkType: string;
 }
 
@@ -119,6 +124,10 @@ export interface VectorClusterPoint {
   y: number;
   embeddingIndex: number;
   sourceChunkId?: string;
+  leafNodeId?: string;
+  docId?: string;
+  docTitle?: string;
+  docSourcePath?: string;
 }
 
 export type GraphMode = 'centroids' | 'clusters';
@@ -140,4 +149,19 @@ export interface ChildClusterBreakdown {
   descendantNodeCount: number;
   descendantChunkCount: number;
   chunkIds: string[];
+}
+
+export type QueryRouteIntent = 'node_id' | 'chunk_id' | 'document' | 'run' | 'none';
+export type QueryRouteReason = 'exact' | 'partial' | 'no_match';
+
+export interface QueryRouteResult {
+  intent: QueryRouteIntent;
+  query: string;
+  matchedNodeId?: string;
+  matchedChunkId?: string;
+  matchedDocId?: string;
+  matchedDocTitle?: string;
+  matchedSourcePath?: string;
+  matchedRunId?: string;
+  reason: QueryRouteReason;
 }

@@ -8,8 +8,10 @@ interface ControlBarProps {
   showParentLinks: boolean;
   pcaScope: PcaScope;
   graphMode: GraphMode;
+  routeStatus?: string;
   onFilterChange: (next: FilterState) => void;
   onQueryChange: (value: string) => void;
+  onQuerySubmit: () => void;
   onSelectSearchResult: (nodeId: string) => void;
   onToggleParentLinks: (value: boolean) => void;
   onPcaScopeChange: (value: PcaScope) => void;
@@ -25,8 +27,10 @@ export function ControlBar(props: ControlBarProps) {
     showParentLinks,
     pcaScope,
     graphMode,
+    routeStatus,
     onFilterChange,
     onQueryChange,
+    onQuerySubmit,
     onSelectSearchResult,
     onToggleParentLinks,
     onPcaScopeChange,
@@ -41,7 +45,13 @@ export function ControlBar(props: ControlBarProps) {
           <input
             value={query}
             onChange={(event) => onQueryChange(event.target.value)}
-            placeholder="keyword, summary text, or node_id"
+            onKeyDown={(event) => {
+              if (event.key === 'Enter') {
+                event.preventDefault();
+                onQuerySubmit();
+              }
+            }}
+            placeholder="exact chunk_id/node_id/file.pdf or prefixed chunk:/node:/doc:/pdf:"
           />
         </label>
 
@@ -153,10 +163,12 @@ export function ControlBar(props: ControlBarProps) {
         </label>
       </div>
 
+      {routeStatus && <div className="search-route-status">{routeStatus}</div>}
+
       {query.trim().length > 0 && (
         <div className="search-results">
           {searchResults.length === 0 ? (
-            <span className="search-empty">No search matches</span>
+            <span className="search-empty">No node suggestions. Use Enter for strict chunk/cluster/pdf routing.</span>
           ) : (
             searchResults.slice(0, 12).map((node) => (
               <button key={node.nodeId} type="button" onClick={() => onSelectSearchResult(node.nodeId)}>

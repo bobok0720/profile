@@ -142,5 +142,74 @@
     "leaf_count": 40,
     "node_count": 45,
     "tree_levels": 3
+  },
+  {
+    "run_id": "20260315-101203--2401-18059v1",
+    "paper_slug": "2401-18059v1",
+    "source_path": "/Users/bobuk/Desktop/profile/tests/fixtures/docs/2401.18059v1.pdf",
+    "output_dir": "out/runs/20260315-101203--2401-18059v1",
+    "created_at": "2026-03-15T10:12:03.836568+00:00",
+    "embedding_model": "voyage-3-large",
+    "status": "failed",
+    "error": "VOYAGE_API_KEY is required when embedding.backend is set to 'voyage'."
+  },
+  {
+    "run_id": "20260315-101229--decoding-speculative-decoding",
+    "paper_slug": "decoding-speculative-decoding",
+    "source_path": "/Users/bobuk/Desktop/profile/tests/fixtures/docs/Decoding_Speculative_Decoding.pdf",
+    "output_dir": "out/runs/20260315-101229--decoding-speculative-decoding",
+    "created_at": "2026-03-15T10:12:29.625107+00:00",
+    "embedding_model": "voyage-3-large",
+    "status": "failed",
+    "error": "VOYAGE_API_KEY is required when embedding.backend is set to 'voyage'."
+  },
+  {
+    "run_id": "20260315-101241--advanced-classical-mechanics",
+    "paper_slug": "advanced-classical-mechanics",
+    "source_path": "/Users/bobuk/Desktop/profile/tests/fixtures/docs/advanced_classical_mechanics.pdf",
+    "output_dir": "out/runs/20260315-101241--advanced-classical-mechanics",
+    "created_at": "2026-03-15T10:12:41.734058+00:00",
+    "embedding_model": "voyage-3-large",
+    "status": "failed",
+    "error": "VOYAGE_API_KEY is required when embedding.backend is set to 'voyage'."
+  },
+  {
+    "run_id": "20260315-101958--2401-18059v1",
+    "paper_slug": "2401-18059v1",
+    "source_path": "/Users/bobuk/Desktop/profile/tests/fixtures/docs/2401.18059v1.pdf",
+    "output_dir": "out/runs/20260315-101958--2401-18059v1",
+    "created_at": "2026-03-15T10:19:58.434023+00:00",
+    "embedding_model": "voyage-3-large",
+    "status": "success",
+    "chunk_count": 196,
+    "leaf_count": 7,
+    "node_count": 10,
+    "tree_levels": 3
+  },
+  {
+    "run_id": "20260315-102035--decoding-speculative-decoding",
+    "paper_slug": "decoding-speculative-decoding",
+    "source_path": "/Users/bobuk/Desktop/profile/tests/fixtures/docs/Decoding_Speculative_Decoding.pdf",
+    "output_dir": "out/runs/20260315-102035--decoding-speculative-decoding",
+    "created_at": "2026-03-15T10:20:35.804107+00:00",
+    "embedding_model": "voyage-3-large",
+    "status": "success",
+    "chunk_count": 141,
+    "leaf_count": 3,
+    "node_count": 4,
+    "tree_levels": 2
+  },
+  {
+    "run_id": "20260315-102050--advanced-classical-mechanics",
+    "paper_slug": "advanced-classical-mechanics",
+    "source_path": "/Users/bobuk/Desktop/profile/tests/fixtures/docs/advanced_classical_mechanics.pdf",
+    "output_dir": "out/runs/20260315-102050--advanced-classical-mechanics",
+    "created_at": "2026-03-15T10:20:50.458836+00:00",
+    "embedding_model": "voyage-3-large",
+    "status": "success",
+    "chunk_count": 616,
+    "leaf_count": 15,
+    "node_count": 19,
+    "tree_levels": 3
   }
 ]

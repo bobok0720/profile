@@ -192,6 +192,12 @@ h1 {
   gap: 6px;
 }
 
+.search-route-status {
+  color: #36594b;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
 .search-results button {
   border: 1px solid #b4c5bb;
   background: var(--chip);

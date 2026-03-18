@@ -1,0 +1,12 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+
+out/
+frontend/dist/
+frontend/node_modules/
+frontend/public/data/runs/
+frontend/public/data/runs.backup.*/
+frontend/dist/data/runs/
+frontend/dist/data/runs.backup.*/

@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import type { ChunkRecord, RunManifestRecord } from '../types';
 import { loadChunkIndex } from '../utils/chunks';
 
-const RUN_INDEX_CANDIDATES = ['/out/runs/index.json', '/data/runs/index.json', '../out/runs/index.json'];
+const RUN_INDEX_CANDIDATES = ['/data/runs/index.json', '/out/runs/index.json', '../out/runs/index.json'];
 
 function normalizeBasePath(path: string): string {
   return path.replace(/\/+$/, '');
@@ -26,6 +26,11 @@ function baseCandidatesForRun(run: RunManifestRecord): string[] {
   candidates.push(`../out/runs/${run.run_id}`);
 
   return [...new Set(candidates)];
+}
+
+function formatRunLabel(run: RunManifestRecord): string {
+  const scope = run.run_type === 'corpus' ? `Corpus (${run.document_count ?? 0} docs)` : 'Document';
+  return `${scope}: ${run.paper_slug} · ${new Date(run.created_at).toLocaleString()}`;
 }
 
 async function loadRunManifest(): Promise<RunManifestRecord[]> {
@@ -213,7 +218,7 @@ export default function ChunkInspectorPage() {
           >
             {availableRuns.map((run) => (
               <option key={run.run_id} value={run.run_id}>
-                {run.paper_slug} · {new Date(run.created_at).toLocaleString()}
+                {formatRunLabel(run)}
               </option>
             ))}
           </select>

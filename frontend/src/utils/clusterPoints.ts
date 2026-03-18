@@ -8,6 +8,7 @@ interface RawClusterPoint {
   y?: unknown;
   doc_id?: unknown;
   doc_title?: unknown;
+  doc_source_path?: unknown;
   chunk_type?: unknown;
 }
 
@@ -25,6 +26,7 @@ function normalizeClusterPoint(raw: RawClusterPoint): ClusterPoint | null {
     y: raw.y,
     docId: typeof raw.doc_id === 'string' ? raw.doc_id : '',
     docTitle: typeof raw.doc_title === 'string' ? raw.doc_title : '',
+    docSourcePath: typeof raw.doc_source_path === 'string' ? raw.doc_source_path : '',
     chunkType: typeof raw.chunk_type === 'string' ? raw.chunk_type : '',
   };
 }

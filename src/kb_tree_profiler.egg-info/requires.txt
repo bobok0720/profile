@@ -5,6 +5,7 @@ tiktoken>=0.7
 sentence-transformers>=3.0
 bertopic>=0.16
 docling>=2.0
+huggingface-hub>=0.24
 openai>=1.40
 
 [dev]

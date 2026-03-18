@@ -143,6 +143,7 @@ def _infer_doc_title(markdown: str, fallback: str) -> str:
 
 def _emit_section_spans(
     doc_id: str,
+    source_path: str,
     doc_title: str,
     section_path: list[str],
     text: str,
@@ -159,6 +160,7 @@ def _emit_section_spans(
         spans.append(
             SectionSpan(
                 doc_id=doc_id,
+                source_path=source_path,
                 section_path=section,
                 text=block,
                 order_index=order,
@@ -176,7 +178,7 @@ def _emit_section_spans(
     return spans, order
 
 
-def _markdown_to_sections(doc_id: str, markdown: str, doc_title: str) -> list[SectionSpan]:
+def _markdown_to_sections(doc_id: str, source_path: str, markdown: str, doc_title: str) -> list[SectionSpan]:
     lines = markdown.splitlines()
     stack: list[str] = [doc_title]
     buffer: list[str] = []
@@ -187,7 +189,7 @@ def _markdown_to_sections(doc_id: str, markdown: str, doc_title: str) -> list[Se
         nonlocal order
         body = "\n".join(buffer).strip()
         if body:
-            emitted, order = _emit_section_spans(doc_id, doc_title, stack, body, order)
+            emitted, order = _emit_section_spans(doc_id, source_path, doc_title, stack, body, order)
             sections.extend(emitted)
 
     for line in lines:
@@ -208,6 +210,7 @@ def _markdown_to_sections(doc_id: str, markdown: str, doc_title: str) -> list[Se
             sections.append(
                 SectionSpan(
                     doc_id=doc_id,
+                    source_path=source_path,
                     section_path=stack[:],
                     text=heading,
                     order_index=order,
@@ -230,6 +233,7 @@ def _markdown_to_sections(doc_id: str, markdown: str, doc_title: str) -> list[Se
         sections.append(
             SectionSpan(
                 doc_id=doc_id,
+                source_path=source_path,
                 section_path=[doc_title, "Document"],
                 text=markdown.strip(),
                 order_index=0,
@@ -253,6 +257,7 @@ def parse_document(doc: Document) -> list[SectionSpan]:
         return [
             SectionSpan(
                 doc_id=doc.doc_id,
+                source_path=doc.source_path,
                 section_path=[fallback_title, "Document"],
                 text=text,
                 order_index=0,
@@ -268,7 +273,7 @@ def parse_document(doc: Document) -> list[SectionSpan]:
 
     extracted = _docling_to_markdown(doc.source_path, suffix)
     doc_title = _infer_doc_title(extracted, fallback_title)
-    return _markdown_to_sections(doc.doc_id, extracted, doc_title)
+    return _markdown_to_sections(doc.doc_id, doc.source_path, extracted, doc_title)
 
 
 def parse_documents(docs: list[Document]) -> list[SectionSpan]:

@@ -61,6 +61,7 @@ output:
 
         first_chunk = json.loads(chunks_file.read_text(encoding="utf-8").splitlines()[0])
         assert "doc_id" in first_chunk
+        assert "doc_source_path" in first_chunk
         assert "section_path" in first_chunk
         assert "chunk_index" in first_chunk
         assert "token_count" in first_chunk
@@ -90,9 +91,13 @@ output:
             "run_id",
             "paper_slug",
             "source_path",
+            "run_type",
+            "embedding_model",
             "created_at",
         ]:
             assert key in report
+        assert report["run_type"] == "document"
+        assert report["document_count"] == 1
 
         vector_payload = json.loads(vector_clusters_file.read_text(encoding="utf-8"))
         assert isinstance(vector_payload, list)
@@ -100,6 +105,10 @@ output:
         first_vector = vector_payload[0]
         for key in ["vector_id", "topic_id", "x", "y", "embedding_index"]:
             assert key in first_vector
+        assert "leaf_node_id" in first_vector
+        assert "doc_id" in first_vector
+        assert "doc_title" in first_vector
+        assert "doc_source_path" in first_vector
 
     index_file = runs_dir / "index.json"
     assert index_file.exists()
@@ -107,8 +116,95 @@ output:
     assert isinstance(index_payload, list)
     success_records = [record for record in index_payload if record.get("status") == "success"]
     assert len(success_records) >= 2
+    assert all(isinstance(record.get("embedding_model"), str) and record.get("embedding_model") for record in success_records)
+    assert all(record.get("run_type") == "document" for record in success_records)
+    assert all(record.get("document_count") == 1 for record in success_records)
 
     assert latest_file.exists()
     latest_payload = json.loads(latest_file.read_text(encoding="utf-8"))
     assert latest_payload.get("status") == "success"
     assert latest_payload.get("run_id") in run_ids
+
+
+def test_end_to_end_outputs_with_corpus_run(tmp_path: Path) -> None:
+    source_dir = tmp_path / "docs"
+    source_dir.mkdir(parents=True, exist_ok=True)
+    (source_dir / "paper_a.txt").write_text("Intro\n\nMethod section with shared theory.", encoding="utf-8")
+    (source_dir / "paper_b.txt").write_text("Abstract\n\nExperiments confirm the same theory.", encoding="utf-8")
+
+    out_dir = tmp_path / "out"
+    runs_dir = out_dir / "runs"
+    latest_file = out_dir / "latest_run.json"
+
+    cfg_path = tmp_path / "config.yaml"
+    cfg_path.write_text(
+        """
+input:
+  source_dir: "{source}"
+  glob_patterns: ["**/*.txt"]
+output:
+  dir: "{out}"
+  runs_dir: "{runs}"
+  latest_pointer_file: "{latest}"
+  corpus:
+    enabled: true
+""".format(
+            source=source_dir.as_posix(),
+            out=out_dir.as_posix(),
+            runs=runs_dir.as_posix(),
+            latest=latest_file.as_posix(),
+        ),
+        encoding="utf-8",
+    )
+
+    cfg = load_config(cfg_path)
+    result = run_pipeline(cfg)
+
+    success_runs = [run for run in result["runs"] if run.get("status") == "success"]
+    assert len(success_runs) == 3
+
+    document_runs = [run for run in success_runs if run.get("report").run_type == "document"]
+    corpus_runs = [run for run in success_runs if run.get("report").run_type == "corpus"]
+    assert len(document_runs) == 2
+    assert len(corpus_runs) == 1
+
+    corpus_run = corpus_runs[0]
+    assert corpus_run["report"].document_count == 2
+    assert corpus_run["report"].source_path == source_dir.resolve().as_posix()
+    assert corpus_run["report"].bertopic_stats["leaf_assignment_type"] == "per_document_leaf_cluster"
+    assert corpus_run["tree_profile"].stats["document_count"] == 2
+
+    roots = [node for node in corpus_run["nodes"] if node.parent_id is None]
+    assert len(roots) == 1
+    assert roots[0].doc_count > 1
+
+    chunk_by_id = {chunk.chunk_id: chunk for chunk in corpus_run["chunks"]}
+    for leaf in corpus_run["leaf_nodes"]:
+        leaf_doc_ids = {chunk_by_id[chunk_id].doc_id for chunk_id in leaf.children_ids}
+        assert len(leaf_doc_ids) == 1
+
+    corpus_output = Path(corpus_run["output_dir"])
+    for filename in [
+        "chunks.jsonl",
+        "leaf_nodes.json",
+        "tree_profile.json",
+        "build_report.json",
+        "cluster_points.json",
+        "vector_clusters.json",
+    ]:
+        assert (corpus_output / filename).exists()
+
+    cluster_points = json.loads((corpus_output / "cluster_points.json").read_text(encoding="utf-8"))
+    assert cluster_points
+    assert all(isinstance(point.get("doc_source_path"), str) and point["doc_source_path"] for point in cluster_points)
+
+    vector_points = json.loads((corpus_output / "vector_clusters.json").read_text(encoding="utf-8"))
+    assert vector_points
+    assert all(isinstance(point.get("leaf_node_id"), str) and point["leaf_node_id"] for point in vector_points)
+    assert all(isinstance(point.get("doc_source_path"), str) and point["doc_source_path"] for point in vector_points)
+
+    index_payload = json.loads((runs_dir / "index.json").read_text(encoding="utf-8"))
+    corpus_records = [record for record in index_payload if record.get("run_type") == "corpus" and record.get("status") == "success"]
+    assert len(corpus_records) == 1
+    assert corpus_records[0]["document_count"] == 2
+    assert isinstance(corpus_records[0].get("input_fingerprint"), str) and corpus_records[0]["input_fingerprint"]

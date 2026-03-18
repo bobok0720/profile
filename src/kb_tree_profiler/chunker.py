@@ -31,6 +31,7 @@ TABLE_BORDER_RE = re.compile(r"^[\s|:\-+]+$")
 @dataclass(slots=True)
 class _ChunkUnit:
     doc_id: str
+    doc_source_path: str
     section_path: list[str]
     text: str
     token_count: int
@@ -287,6 +288,7 @@ def build_chunks(
             token_count = counter.count(part)
             unit = _ChunkUnit(
                 doc_id=span.doc_id,
+                doc_source_path=span.source_path,
                 section_path=span.section_path,
                 text=part,
                 token_count=token_count,
@@ -333,6 +335,7 @@ def build_chunks(
                 Chunk(
                     chunk_id=chunk_id,
                     doc_id=doc_id,
+                    doc_source_path=unit.doc_source_path,
                     section_path=unit.section_path,
                     chunk_index=idx,
                     text=unit.text,
